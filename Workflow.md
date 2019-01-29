@@ -29,7 +29,7 @@ Issues can also be assigned to other users, tagged with labels für quicker sear
 
 [[images/git_workflow.png | height = 200px ]]
 
-### Feature Branches
+## Feature Branches
 **Name:**
 * feature/Maroon-< issue number >_< short issue description >
 
@@ -42,7 +42,7 @@ Issues can also be assigned to other users, tagged with labels für quicker sear
 * git commit -amend
 * git squash
 
-#### Procedure
+### Procedure
 1. Create new feature branch
 * git checkout -b myFeature develop
 2. Commit your changes
@@ -52,3 +52,7 @@ Issues can also be assigned to other users, tagged with labels für quicker sear
 4. Push your feature branch
 * git push
 5. Create Pull Request
+
+## Pull Request
+[Pull requests](https://help.github.com/articles/about-pull-requests/) let you tell others about changes you've pushed to the repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary.
+
