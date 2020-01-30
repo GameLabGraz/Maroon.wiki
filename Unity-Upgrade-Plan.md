@@ -1,1 +1,1 @@
-[[images/unity_upgrade_plan.png | height = 100px ]]
+[[images/unity_upgrade_plan.png ]]
