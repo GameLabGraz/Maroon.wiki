@@ -1,3 +1,5 @@
+***
+
 This is a work in progress. More info will be added as soon as new conventions are established.
 
 ***
@@ -33,3 +35,6 @@ The following structure is found in the root folder of this repository. Note: Th
 ***
 
 # Naming conventions
+TBA
+
+***
