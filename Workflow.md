@@ -31,6 +31,17 @@ TODO: Upate with new labels and add short descriptions which label is used in wh
 
 [[images/git_workflow.png | height = 200px ]]
 
+## Procedure
+1. Create new feature branch
+* git checkout -b myFeature develop
+2. Commit your changes
+* git commit -m "my changes"
+3. Amend your changes for a clean history
+* git commit -amend
+4. Push your feature branch
+* git push
+5. Create Pull Request
+
 ## Feature Branches
 **Name:**
 * feature/Maroon-< issue number >_< short issue description >
@@ -44,17 +55,7 @@ TODO: Upate with new labels and add short descriptions which label is used in wh
 * git commit -amend
 * git squash
 
-### Procedure
-1. Create new feature branch
-* git checkout -b myFeature develop
-2. Commit your changes
-* git commit -m "my changes"
-3. Amend your changes for a clean history
-* git commit -amend
-4. Push your feature branch
-* git push
-5. Create Pull Request
-
 ## Pull Request
 [Pull requests](https://help.github.com/articles/about-pull-requests/) let you tell others about changes you've pushed to the repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary.
 
+***
