@@ -22,7 +22,7 @@ energy it produces a visible spark. The second experiment
 shows a balloon placed between a Van de Graaff generator and a grounding sphere.
 Users can observe the behavior of the balloon by charging the generator.
 
-<img src="../blob/develop/images/screenshots/experiment-vandegraff-2.png" width="600"/>
+<img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-vandegraff-2.png" width="600"/>
 
 ### Falling Coil and Faraday’s Law
 In the Falling Coil experiment, a small magnet is positioned some distance above
@@ -46,7 +46,7 @@ feature in this experiment is that the user can also feel the acting force throu
 feedback which corresponds to the force. This gives the user an ”extra-dimension”
 for an even better experience.
 
-<img src="/images/screenshots/experiment-faradays-law.png" width="600"/>
+<img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-faradays-law.png" width="600"/>
 
 ### Capacitor
 A capacitor is an electrical component which consists of two electrically conductive
@@ -63,7 +63,7 @@ the behavior of charges in the electric field by placing them into the field. Th
 underlying electric field can be visualized by using field lines and a 3D vector field
 visualization.
 
-<img src="/images/screenshots/experiment-capacitor.png" width="600"/>
+<img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-capacitor.png" width="600"/>
 
 ### Huygens Principle 
 The Huygens Principle experiment is one of the first experiment in Maroon that does
@@ -78,4 +78,4 @@ the interference pattern behind the plate. The user can also replace the used pl
 with other plates which have more or fewer slits. This leads to different interference
 patterns. For a better wave illustration, the wave color can be freely changed.
 
-<img src="/images/screenshots/experiment-huygens-principle.png" width="600"/>
+<img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-huygens-principle.png" width="600"/>
