@@ -1,4 +1,11 @@
-### Van de Graaff Generator
+***
+
+This site contains experiment descriptions. They will be moved to the website after refactoring the experiments and creating new screenshots.
+
+***
+
+
+# Van de Graaff Generator
 
 A Van de Graff generator is an electrostatic generator and converts mechanical energy
 into electrical energy. It is one of the most frequently used device for physics
@@ -15,7 +22,7 @@ energy it produces a visible spark. The second experiment
 shows a balloon placed between a Van de Graaff generator and a grounding sphere.
 Users can observe the behavior of the balloon by charging the generator.
 
-<img src="/images/screenshots/experiment-vandegraff-2.png" width="600"/>
+<img src="../images/screenshots/experiment-vandegraff-2.png" width="600"/>
 
 ### Falling Coil and Faraday’s Law
 In the Falling Coil experiment, a small magnet is positioned some distance above
