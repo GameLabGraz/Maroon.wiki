@@ -4,6 +4,12 @@ This is a work in progress. More info will be added as soon as new conventions a
 
 ***
 
+# File types
+
+In order to prevent import issues during version upgrades all models should be included via FBX. Blender and other 3d-model files should not be placed inside the unity folder.
+
+***
+
 # Folder structure
 The following structure is found in the root folder of this repository. Note: This is the intended folder structure, the project does not follow this structure consistently yet.
 
