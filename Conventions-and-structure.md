@@ -44,7 +44,10 @@ The following structure is found in the root folder of this repository. Note: Th
         * `laboratory/`
         * `menu/`
         * `experiments/`
-          * ``
+          * `experiment-1/`
+            * Contains all assets (prefabs, scripts, materials, scenes, etc.) that are only used for this room
+          * `experiment-2/`
+          * ...
     * `0Unused`
       * Contains all assets that are imported to but not used in the project. These files should either be refactored to be usable again or deleted from the project.
     * `WebGLTemplates/`
