@@ -1,0 +1,33 @@
+***
+
+# Software components
+
+## Unity
+| Name             | Download                    |
+|------------------|-----------------------------|
+| Unity 2018.4.7f1 | [Unity]                     |
+
+[Unity]: https://unity.com/
+
+## VR SDKs
+| SteamVR 1.2.3 | [SteamVR Plugin] |
+| VRTK 3.3.0 | [VRTK Plugin] |
+| HTC Vive | [HTC Vive] |
+| Oculus | [Oculus Integration] |
+| Samung Gear VR | [Samsung Gear VR] |
+
+
+[SteamVR Plugin]: https://github.com/ValveSoftware/steamvr_unity_plugin/releases/download/1.2.3/SteamVR.Plugin.unitypackage
+[VRTK Plugin]: https://github.com/thestonefox/VRTK/archive/3.3.0.zip
+[HTC Vive]: https://www.vive.com
+[Oculus Integration]: https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022
+[Google VR SDK for Unity]: https://developers.google.com/vr/unity/download
+[Samsung Gear VR]: https://www.samsung.com/us/mobile/virtual-reality/gear-vr
+
+***
+
+# Unity upgrade plan
+
+[[images/unity_upgrade_plan.png ]]
+
+***
