@@ -3,19 +3,29 @@
 # Software components
 
 ## Unity
-| Name             | Download                    |
-|------------------|-----------------------------|
-| Unity 2018.4.7f1 | [Unity]                     |
+| Name  | Version    | Download           |
+|-------|------------|--------------------|
+| Unity | 2018.4.7f1 | [Unity]            |
 
 [Unity]: https://unity.com/
 
 ## VR SDKs
+
+| Name  | Version    | Download           |
+|-------|------------|--------------------|
 | SteamVR 1.2.3 | [SteamVR Plugin] |
 | VRTK 3.3.0 | [VRTK Plugin] |
 | HTC Vive | [HTC Vive] |
 | Oculus | [Oculus Integration] |
 | Samung Gear VR | [Samsung Gear VR] |
 
+## Blender
+Note: We are currently migrating all assets to blender 2.8. Some still require blender 2.79.
+| Name    | Version    | Download           |
+|---------|------------|--------------------|
+| Blender | 2.82       | [Blender]          |
+
+[Blender]: https://www.blender.org/download/
 
 [SteamVR Plugin]: https://github.com/ValveSoftware/steamvr_unity_plugin/releases/download/1.2.3/SteamVR.Plugin.unitypackage
 [VRTK Plugin]: https://github.com/thestonefox/VRTK/archive/3.3.0.zip
