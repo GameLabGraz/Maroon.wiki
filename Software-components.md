@@ -3,9 +3,9 @@
 # Software versions and links
 
 ## Unity
-| Name  | Version    | Download           |
-|-------|------------|--------------------|
-| Unity | 2018.4.7f1 | [Unity]            |
+| Name  | Version     | Download           |
+|-------|-------------|--------------------|
+| Unity | 2018.4.16f1 | [Unity]            |
 
 [Unity]: https://unity.com/
 
