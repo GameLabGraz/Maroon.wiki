@@ -4,7 +4,6 @@ This site contains experiment descriptions. They will be moved to the website af
 
 ***
 
-
 # Van de Graaff Generator
 
 A Van de Graff generator is an electrostatic generator and converts mechanical energy
@@ -24,7 +23,9 @@ Users can observe the behavior of the balloon by charging the generator.
 
 <img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-vandegraff-2.png" width="600"/>
 
-### Falling Coil and Faraday’s Law
+***
+
+# Falling Coil and Faraday’s Law
 In the Falling Coil experiment, a small magnet is positioned some distance above
 the table and a conducting non-magnetic ring is then dropped down onto it. If the
 coils enters the magnetic field of the magnet, a current is induced. Once there is a
@@ -48,7 +49,9 @@ for an even better experience.
 
 <img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-faradays-law.png" width="600"/>
 
-### Capacitor
+***
+
+# Capacitor
 A capacitor is an electrical component which consists of two electrically conductive
 surfaces which are separated from each other by an insulating material, the dielectric.
 It stores electric charge and the associated energy in an electric field. The stored
@@ -65,7 +68,9 @@ visualization.
 
 <img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-capacitor.png" width="600"/>
 
-### Huygens Principle 
+***
+
+# Huygens Principle 
 The Huygens Principle experiment is one of the first experiment in Maroon that does
 not deal with electromagnetism. It shows the physical model of diffraction, which
 states that every point of a wavefront can be seen as a starting point of a new wave,
@@ -79,3 +84,5 @@ with other plates which have more or fewer slits. This leads to different interf
 patterns. For a better wave illustration, the wave color can be freely changed.
 
 <img src="https://raw.githubusercontent.com/GamesResearchTUG/Maroon/develop/images/screenshots/experiment-huygens-principle.png" width="600"/>
+
+***
