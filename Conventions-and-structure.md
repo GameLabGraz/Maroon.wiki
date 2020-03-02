@@ -25,6 +25,26 @@ The following structure is found in the root folder of this repository. Note: Th
   * `Assets/`
     * `0Refactored/` (rename to `Maroon/`)
       * Contains all relevant assets for Maroon (all files that are not part of a plugin or imported external assets)
+      * `reusableBase/`
+        * Contains reusable/global base assets such as the player or the camera
+      * `reusableFonts/`
+        * Contains fonts
+      * `reusableGui/`
+        * Contains reusable user interface elements
+      * `reusableImages/`
+        * Contains central images such as logos or icons
+      * `reusableMaterials/`
+        * Contains materials that occur often in the project (such as materials for walls and floors)
+      * `reusablePrefabs/`
+        * `prefab-1/`
+          * Contains reusable prefabs and all related assets (materials, scripts, etc.) only used for this prefab
+        * `prefab-2/`
+        * ...
+      * `scenes/` (rename to `rooms/` maybe?)
+        * `laboratory/`
+        * `menu/`
+        * `experiments/`
+          * ``
     * `0Unused`
       * Contains all assets that are imported to but not used in the project. These files should either be refactored to be usable again or deleted from the project.
     * `WebGLTemplates/`
