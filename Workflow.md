@@ -33,13 +33,13 @@ TODO: Upate with new labels and add short descriptions which label is used in wh
 
 ## Procedure
 1. Create new feature branch
-* git checkout -b myFeature develop
+  * `git checkout -b myFeature develop`
 2. Commit your changes
-* git commit -m "my changes"
+  * `git commit -m "my changes"`
 3. Amend your changes for a clean history
-* git commit -amend
+  * `git commit -amend`
 4. Push your feature branch
-* git push
+  * `git push`
 5. Create Pull Request
 
 ## Feature Branches
