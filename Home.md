@@ -1,2 +1,14 @@
 Welcome to the wiki, here we collect info on how we develop Maroon. If you are looking for general information about Maroon please have a look at our [ReadMe](../) or [Website](https://maroon.tugraz.at/).
 
+***
+
+# Contents
+
+* [Conventions and structure](/Conventions-and-structure)
+  * Information on how we structure and name files, assets, variables and other things related to the project
+
+* [Unity Upgrade Plan](/Unity-Upgrade-Plan)
+  * Plan how we will upgrade to new unity versions
+
+* [Workflow](/Workflow)
+  * Information on how we structure ToDos and Issues, how we utilize GitHub and what our git workflow looks like
