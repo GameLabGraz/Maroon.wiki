@@ -43,7 +43,7 @@ The following structure is found in the root folder of this repository. Note: Th
         * Contains central images such as logos or icons
       * `reusableMaterials/`
         * Contains materials that occur often in the project (such as materials for walls and floors)
-      * `reusablePrefabs/`
+      * `reusablePrefabs/` (maybe split this to reusableModels, reusableVisualizations etc.)
         * `prefab-1/`
           * Contains reusable prefabs and all related assets (materials, scripts, etc.) only used for this prefab
         * `prefab-2/`
