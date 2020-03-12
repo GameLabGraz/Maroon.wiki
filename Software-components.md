@@ -7,7 +7,7 @@
 |-------|-------------|--------------------|
 | Unity | 2018.4.16f1 | [Unity]            |
 
-[Unity]: https://unity.com/
+[Unity]: https://unity3d.com/get-unity/download/archive
 
 ## VR SDKs
 
