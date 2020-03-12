@@ -26,6 +26,19 @@
 [Google VR SDK for Unity]: https://developers.google.com/vr/unity/download
 [Samsung Gear VR]: https://www.samsung.com/us/mobile/virtual-reality/gear-vr
 
+***
+
+## Including frameworks, plugins, other components
+
+Please inform other developers before including additional components. If you import a component make sure to add all files including the readme, documentation and the license. It is also important to check if the license of the component is compatible with this project.
+
+Compatible open source licenses:
+* CC-0
+* MIT
+* This list is not completed yet
+
+***
+
 ## Blender
 Note: We are currently migrating all assets to blender 2.8. Some still require blender 2.79.
 | Name    | Version    | Download           |
