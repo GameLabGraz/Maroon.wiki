@@ -36,11 +36,6 @@ Note: We are currently migrating all assets to blender 2.8. Some still require b
 
 ***
 
-
-
-
-***
-
 # Unity upgrade plan
 
 [[images/unity_upgrade_plan.png ]]
