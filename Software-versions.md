@@ -1,6 +1,14 @@
 ***
 
-# Software versions
+## Blender
+Note: We are currently migrating all assets to blender 2.8. Some still require blender 2.79.
+| Name    | Version    | Download           |
+|---------|------------|--------------------|
+| Blender | 2.82       | [Blender]          |
+
+[Blender]: https://www.blender.org/download/
+
+***
 
 ## Unity
 | Name  | Version     | Download           |
@@ -28,13 +36,7 @@
 
 ***
 
-## Blender
-Note: We are currently migrating all assets to blender 2.8. Some still require blender 2.79.
-| Name    | Version    | Download           |
-|---------|------------|--------------------|
-| Blender | 2.82       | [Blender]          |
 
-[Blender]: https://www.blender.org/download/
 
 
 ***
