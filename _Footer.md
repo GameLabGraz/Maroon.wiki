@@ -1,1 +1,1 @@
-Maroon
+The ultimate guide to contribute to Maroon
