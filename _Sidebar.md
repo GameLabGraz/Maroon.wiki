@@ -10,4 +10,4 @@
 
 **Workflow**\
 [Git](./Git)\
-[Issue-/Progress-Tracking](./Issue-/Progress-Tracking)
+[Issue-/Progress-Tracking](./Issue--Progress-Tracking)
