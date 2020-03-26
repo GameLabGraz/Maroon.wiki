@@ -17,6 +17,14 @@ Note: We are currently migrating all assets to blender 2.8. Some still require b
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
+***
+
+## Unity upgrade plan
+
+[[images/unity_upgrade_plan.png ]]
+
+***
+
 ## VR SDKs
 
 | Name           | Version    | Download             | Notes |
@@ -33,11 +41,5 @@ Note: We are currently migrating all assets to blender 2.8. Some still require b
 [Oculus Integration]: https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022
 [Google VR SDK for Unity]: https://developers.google.com/vr/unity/download
 [Samsung Gear VR]: https://www.samsung.com/us/mobile/virtual-reality/gear-vr
-
-***
-
-# Unity upgrade plan
-
-[[images/unity_upgrade_plan.png ]]
 
 ***
