@@ -33,6 +33,12 @@ Unity rotation convention:
 
 ***
 
+## Origin
+
+The origin of a model should be chosen to make it as easy as possible to place the object in a scene. For example, if the object is a lamp that is mounted to the ceiling the origin should be in the middle of the part of the lamp that touches the ceiling. If the object is a door the origin should be at height 0, forward 0 and in the middle of the width, so that the door can be easily placed to touch the wall and floor.
+
+***
+
 ## Importing
 
 In order to prevent import issues during version upgrades all models should be included via FBX. Blender and other 3d-model files should not be placed inside the unity folder.
