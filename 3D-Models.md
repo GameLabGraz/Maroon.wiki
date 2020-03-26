@@ -13,6 +13,16 @@ Here is a checklist for correct model scaling:
 
 ***
 
+## Rotation
+
+In Unity, this is the rotation convention:
+* Positive x: Right (red)
+* Positive Y: Up (green)
+* Positive Z: Forward (blue)
+
+
+***
+
 ## Importing
 
 In order to prevent import issues during version upgrades all models should be included via FBX. Blender and other 3d-model files should not be placed inside the unity folder.
