@@ -1,4 +1,4 @@
-# Conventions
-* Software versions
-* Blender
-* Unity
+**Conventions**
+Software versions\
+Blender\
+Unity\
