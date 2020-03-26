@@ -15,8 +15,10 @@ Here is a checklist for correct model scaling:
 
 ## Rotation
 
+Unity uses a left-handed coordinate system. Blender, right-handed.
+
 In Unity, this is the rotation convention:
-* Positive x: Right (red)
+* Positive X: Right (red)
 * Positive Y: Up (green)
 * Positive Z: Forward (blue)
 
