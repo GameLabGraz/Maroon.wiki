@@ -6,8 +6,8 @@
 [Folder structure](./Folder-structure)\
 [Naming](./Naming)\
 [3D Models](./§D-Models)\
-[Including components](./Including-components)\
+[Including components](./Including-components)
 
 **Workflow**\
-Issue-/Progresstracking
-Git
+[Git](./Git)\
+[Issue-/Progress-Tracking](./Issue-/Progress-Tracking)
