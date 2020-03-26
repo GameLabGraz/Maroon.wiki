@@ -15,7 +15,7 @@ Here is a checklist for correct model scaling:
 
 ## Rotation
 
-Unity uses a left-handed coordinate system. Blender, right-handed.
+Unity uses a left-handed coordinate system. Blender uses a right-handed one. Therefore a conversation is needed when importing from Blender to Unity.
 
 In Unity, this is the rotation convention:
 * Positive X: Right (red)
