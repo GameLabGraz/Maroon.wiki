@@ -29,5 +29,8 @@ In Unity, this is the rotation convention:
 
 In order to prevent import issues during version upgrades all models should be included via FBX. Blender and other 3d-model files should not be placed inside the unity folder.
 
+TODO:
+https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation
+
 
 ***
