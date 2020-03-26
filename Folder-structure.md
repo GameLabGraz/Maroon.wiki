@@ -1,4 +1,3 @@
-# Folder structure
 The following structure is found in the root folder of this repository. Note: This is the intended folder structure, the project does not follow this structure consistently yet.
 
 * `blender/` (maybe rename to `3d-models/`)
