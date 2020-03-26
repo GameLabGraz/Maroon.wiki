@@ -1,6 +1,6 @@
 ***
 
-# Projectflow
+## Projectflow
 Issues are used to track ideas, enhancements, tasks or bugs for work on Maroon. The [project board](../projects/1) is used to organize and prioritize them. The structure is similar to the Kanban board. Kanban boards visually depict work at various stages of a process. Cards are used to represent work items and columns to represent each stage of the process. Cards are moved from left to right to show the progress.
 
 ## Automatic Management
