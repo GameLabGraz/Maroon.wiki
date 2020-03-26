@@ -8,3 +8,7 @@ Compatible open source licenses:
 * This list is not completed yet
 
 ***
+
+This is a work in progress, in the future there should be a central place where we collect all included components, licenses etc.
+
+***
