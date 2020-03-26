@@ -4,7 +4,7 @@
 
 **Conventions**\
 [Folder structure](./Folder-structure)\
-[Naming](./Naming-things)\
+[Naming things](./Naming-things)\
 [3D Models](./§D-Models)\
 [Including components](./Including-components)
 
