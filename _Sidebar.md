@@ -4,9 +4,9 @@
 
 **Conventions**\
 [Folder structure](./Folder-structure)\
-Blender\
+[Naming](./Naming)\
+[3D Models](./§D-Models)\
 [Including components](./Including-components)\
-Unity\
 
 **Workflow**\
 Issue-/Progresstracking
