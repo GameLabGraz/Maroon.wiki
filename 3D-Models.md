@@ -18,15 +18,18 @@ Here is a checklist for correct model scaling:
 Unity uses a left-handed coordinate system. Blender uses a right-handed one. Therefore a conversation is needed when importing from Blender to Unity.
 
 Blender rotation convention:
-* Positive X: Left (red)
-* Positive Y: Backwards (green)
-* Positive Z: Up (blue)
+| Direction  | Color    | Interpretation     |
+|------------|----------|--------------------|
+| Positive X | Red      | Left               |
+| Positive Y | Green    | Backwards          |
+| Positive Z | Blue     | Up                 |
 
 Unity rotation convention:
-* Positive X: Right (red)
-* Positive Y: Up (green)
-* Positive Z: Forward (blue)
-
+| Direction  | Color    | Interpretation     |
+|------------|----------|--------------------|
+| Positive X | Red      | Right              |
+| Positive Y | Green    | Up                 |
+| Positive Z | Blue     | Forward            |
 
 ***
 
