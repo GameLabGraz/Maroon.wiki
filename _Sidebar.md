@@ -5,7 +5,7 @@
 **Conventions**\
 [Folder structure](./Folder-structure)\
 [Naming things](./Naming-things)\
-[3D Models and Scaling](./3D-Models-and-Scaling)\
+[3D Models](./3D-Models)\
 [Including components](./Including-components)
 
 **Workflow**\
