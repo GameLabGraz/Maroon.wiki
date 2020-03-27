@@ -50,15 +50,29 @@ Blender steps
   * The location of the model has to be (0, 0, 0)
   * The rotation has to be (0, 0, 0)
   * The scale has to be (1, 1, 1)
-  * If this is not the case TODO
+  * If this is not the case use `CTRL` + `A` and select `All transforms`
 * The model has to be oriented in along the Y-axis, with the front pointing in the negative Y direction
 * The top of the model has to point in the positive Z direction
 * Delete all unwanted objects such as cameras or lights, or select only the objects that should be exported
-* Select export FBX
-* If the desired objects are selected, select the option 'Selected Objects'
-* If the model is a simple model without animations
-  * Select the option `Apply Transform`
 
+* If the model is a simple model without animations/armatures
+  * Select export FBX
+  * If the desired objects are selected, select the option 'Selected Objects'
+  * Select the option `Apply Transform`
+  * Export FBX file
+
+* If the model has animations/armatures
+  * Rotate the object along the X axis: -90 degrees
+  * Use `CTRL` + `A`, select `Rotation`
+  * Rotate the object along the X axis: 90 degrees
+  * Do *not* apply the rotation this time
+  * Select export FBX
+  * If the desired objects are selected, select the option 'Selected Objects'
+  * Set `Apply Scalings` to `FBX Units Scale`
+  * Uncheck `Apply Transform`
+
+A good tutorial is available here:\
+https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation
 
 ***
 
