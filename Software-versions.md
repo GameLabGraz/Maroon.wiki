@@ -1,7 +1,6 @@
 ***
 
 ## Blender
-Note: We are currently migrating all assets to blender 2.8. Some still require blender 2.79.
 | Name    | Version    | Download           |
 |---------|------------|--------------------|
 | Blender | 2.82       | [Blender]          |
