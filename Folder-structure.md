@@ -2,6 +2,8 @@
 
 The following structure is found in the root folder of this repository. Note: This is the intended folder structure, the project does not follow this structure consistently yet.
 
+***
+
 * `blender/` (maybe rename to `3d-models/`)
   * `3d-model-1/`
     * Contains blender files for this 3d-model and other related files
