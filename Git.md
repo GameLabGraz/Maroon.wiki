@@ -1,4 +1,4 @@
-# Git Workflow
+## Overview
 * Protected branches: master, develop
 * All commits must be made to a non-protected branch
 * Separate branch for each task (action, feature, defect)
