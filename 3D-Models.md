@@ -71,6 +71,7 @@ Blender steps
   * If the desired objects are selected, select the option `Selected Objects`
   * Set `Apply Scalings` to `FBX Units Scale`
   * Uncheck `Apply Transform`
+  * Export FBX file
 
 Unity steps
 * Import FBX file 
