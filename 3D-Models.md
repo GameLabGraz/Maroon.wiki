@@ -56,8 +56,8 @@ Blender steps
 * Delete all unwanted objects such as cameras or lights, or select only the objects that should be exported
 
 * If the model is a simple model without animations/armatures
-  * Select export FBX
-  * If the desired objects are selected, select the option 'Selected Objects'
+  * Open the FBX exporter
+  * If the desired objects are selected, select the option `Selected Objects`
   * Select the option `Apply Transform`
   * Export FBX file
 
@@ -67,7 +67,7 @@ Blender steps
   * Rotate the object along the X axis: 90 degrees
   * Do *not* apply the rotation this time
   * Select export FBX
-  * If the desired objects are selected, select the option 'Selected Objects'
+  * If the desired objects are selected, select the option `Selected Objects`
   * Set `Apply Scalings` to `FBX Units Scale`
   * Uncheck `Apply Transform`
 
