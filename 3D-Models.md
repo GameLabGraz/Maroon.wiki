@@ -71,6 +71,9 @@ Blender steps
   * Set `Apply Scalings` to `FBX Units Scale`
   * Uncheck `Apply Transform`
 
+Unity steps
+* Import FBX file 
+
 A good tutorial is available here:\
 https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation
 
