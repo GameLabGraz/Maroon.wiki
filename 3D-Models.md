@@ -39,12 +39,29 @@ The origin of a model should be chosen to make it as easy as possible to place t
 
 ***
 
-## Importing
+## Exporting from Blender and importing into Unity
 
 In order to prevent import issues during version upgrades all models should be included via FBX. Blender and other 3d-model files should not be placed inside the unity folder.
 
-TODO:
-https://www.immersivelimit.com/tutorials/blender-to-unity-export-correct-scale-rotation
+Blender steps
+* The model is modeled in the correct scale, if not, scale the model accordingly
+* The origin of the model is placed in an appropriate spot
+* Check if the transform settings are correct (in object mode)
+  * The location of the model has to be (0, 0, 0)
+  * The rotation has to be (0, 0, 0)
+  * The scale has to be (1, 1, 1)
+  * If this is not the case TODO
+* The model has to be oriented in along the Y-axis, with the front pointing in the negative Y direction
+* The top of the model has to point in the positive Z direction
+* Delete all unwanted objects such as cameras or lights, or select only the objects that should be exported
+* Select export FBX
+* If the desired objects are selected, select the option 'Selected Objects'
+* If the model is a simple model without animations
+  * Select the option `Apply Transform`
 
+
+***
+
+Note: There is a blender script planned that automates the steps
 
 ***
