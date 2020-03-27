@@ -58,6 +58,7 @@ Blender steps
 * If the model is a simple model without animations/armatures
   * Open the FBX exporter
   * If the desired objects are selected, select the option `Selected Objects`
+  * Set `Apply Scalings` to `All Local`
   * Select the option `Apply Transform`
   * Export FBX file
 
