@@ -67,7 +67,7 @@ Blender steps
   * Use `CTRL` + `A`, select `Rotation`
   * Rotate the object along the X axis: 90 degrees
   * Do *not* apply the rotation this time
-  * Select export FBX
+  * Open the FBX exporter
   * If the desired objects are selected, select the option `Selected Objects`
   * Set `Apply Scalings` to `FBX Units Scale`
   * Uncheck `Apply Transform`
