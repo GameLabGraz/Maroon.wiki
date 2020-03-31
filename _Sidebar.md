@@ -3,10 +3,12 @@
 [Software versions](./Software-versions)
 
 **Conventions**\
-[Folder structure](./Folder-structure)\
 [Naming things](./Naming-things)\
+[Folder structure](./Folder-structure)\
+[Including components](./Including-components)\
+
 [3D Models](./3D-Models)\
-[Including components](./Including-components)
+[Scenes](./Scenes)
 
 **Workflow**\
 [Git](./Git)\
