@@ -11,5 +11,5 @@
 [:moyai: 3D Models](./3D-Models)
 
 **Workflow**\
-[Git](./Git)\
-[Issues and Progress](./Issues-and-Progress)
+[:link: Git](./Git)\
+[:interrobang: Issues and Progress](./Issues-and-Progress)
