@@ -1,6 +1,10 @@
 ***
 
-There is a prefab planned that already contains the basic scene setup. Stay tuned
+There is a prefab planned that already contains the basic scene setup. Stay tuned.
+
+***
+
+There are conventions any scene should follow.
 
 * The floor is placed at height 0
 * If you enter a room the door is at (0,0,0) and positive X faces right, positive y faces up, and positive z faces forward.
