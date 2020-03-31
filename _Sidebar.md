@@ -7,8 +7,8 @@
 [Folder structure](./Folder-structure)\
 [Including components](./Including-components)
 
-[3D Models](./3D-Models)\
-[Scenes](./Scenes)
+[Scenes](./Scenes)\
+[3D Models](./3D-Models)
 
 **Workflow**\
 [Git](./Git)\
