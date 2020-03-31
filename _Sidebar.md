@@ -3,7 +3,7 @@
 [Software versions](./Software-versions)
 
 **Conventions**\
-[Naming things](./Naming-things)\
+[:speech_balloon: Naming things](./Naming-things)\
 [:file_folder: Folder structure](./Folder-structure)\
 [Including components](./Including-components)
 
