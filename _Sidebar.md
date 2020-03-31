@@ -1,6 +1,6 @@
 **General**\
-[Home](./)\
-[Software versions](./Software-versions)
+[:house: Home](./)\
+[:bookmark_tabs: Software versions](./Software-versions)
 
 **Conventions**\
 [:speech_balloon: Naming things](./Naming-things)\
