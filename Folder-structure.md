@@ -21,7 +21,7 @@ The following structure is found in the root folder of this repository. Note: Th
   * Contains the unity project
   * `Assets/`
     * `0Refactored/` (rename to `Maroon/`)
-      * Contains all relevant assets for Maroon (all files that are not part of a plugin or imported external assets)
+      * Contains all relevant assets for Maroon. The idea is to have all of our unity assets structured in this folder so that all files that are part of a plugin or imported external asset can stay our of this folder. Imported assets often have a different naming convention and break or are difficult to update if moved from their default location. 
       * `reusableBase/`
         * Contains reusable/global base assets such as the player or the camera
       * `reusableFonts/`
