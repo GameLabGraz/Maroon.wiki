@@ -4,7 +4,7 @@
 
 **Conventions**\
 [Naming things](./Naming-things)\
-[Folder structure](./Folder-structure)\
+[:file_folder: Folder structure](./Folder-structure)\
 [Including components](./Including-components)
 
 [Scenes](./Scenes)\
