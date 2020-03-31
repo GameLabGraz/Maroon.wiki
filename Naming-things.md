@@ -3,6 +3,18 @@
 For all assets we use names from old testament in order of appearance.
 
 ***
+ Suggestion (might be subject to change):
+
+| Prefix | Asset type | Example                |
+|--------|------------|------------------------|
+| mat    | Material   | matFloor               |
+| scr    | Script     | scrCollisionController |
+| scn    | Scene      | scnLaboratory          |
+| pre    | Prefab     | preMagnet              |
+| msh    | Mesh       | mshLaboratorySegment   |
+| tex    | Texture    | texWood                |
+
+***
 
 
 This is a work in progress. More info will be added as soon as new conventions are established. We basically want to prevent this:
