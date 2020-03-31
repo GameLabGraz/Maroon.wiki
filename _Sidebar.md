@@ -7,8 +7,8 @@
 [:card_file_box: Folder structure](./Folder-structure)\
 [:package: Including components](./Including-components)
 
-[Scenes](./Scenes)\
-[3D Models](./3D-Models)
+[:sunrise_over_mountains: Scenes](./Scenes)\
+[:moyai: 3D Models](./3D-Models)
 
 **Workflow**\
 [Git](./Git)\
