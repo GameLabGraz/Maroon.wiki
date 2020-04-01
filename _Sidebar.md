@@ -8,6 +8,7 @@
 [:package: Including components](./Including-components)
 
 [:sunrise_over_mountains: Scenes](./Scenes)\
+[:page_with_curl: Scripts](./Scripts)\
 [:art: Materials](./Materials)\
 [:moyai: 3D Models](./3D-Models)
 
