@@ -4,10 +4,11 @@ The following structure is found in the root folder of this repository. Note: Th
 
 ***
 
-* `blender/` (maybe rename to `3d-models/`)
+* `3d-models/`
   * `3d-model-1/`
-    * Contains blender files for this 3d-model and other related files
+    * Contains files for this 3d-model and related files
   * `3d-model-2/`
+    * Contains files for this 3d-model and related files
   * ...
 
 * `gimp/` (maybe rename to `textures/` or `images/` or merge with `images/` folder)
