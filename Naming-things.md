@@ -2,7 +2,7 @@
 
 ## Assets
 
-We name all assets in camelCase with a prefix according to this table:
+Assets are named in `camelCase` with a prefix according to this table:
 
 | Prefix | Asset type | Example                |
 |--------|------------|------------------------|
@@ -12,5 +12,9 @@ We name all assets in camelCase with a prefix according to this table:
 | pre    | Prefab     | preMagnet              |
 | msh    | Mesh       | mshLaboratorySegment   |
 | tex    | Texture    | texWood                |
+
+## Folders
+
+Top level folders are named in `kebab-case`, asset folders use `PascalCase`.
 
 ***
