@@ -3,7 +3,9 @@
 For all assets we use names from old testament in order of appearance.
 
 ***
- Suggestion (might be subject to change):
+## Assets
+
+We name all assets in camelCase with a prefix according to this table:
 
 | Prefix | Asset type | Example                |
 |--------|------------|------------------------|
