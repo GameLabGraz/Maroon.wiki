@@ -1,5 +1,12 @@
 ***
 
+## Notable reusable 3d-models
+
+### References
+The folder `3d-models/Reference` contains reference models for model size and rotation. They can be used for orienting and scaling other models. The models have a corresponding prefab in the folder `unity/Assets/0Refactored/reusablePrefabs/reference`. After they are placed in a scene or prefab and making sure they have a scale factor of 1 and are not rotated, they can be used as a reference for the rotation and size of other models.
+
+***
+
 ## Scaling
 
 Unity works with arbitrary units. The default physics work on the assumption that one unit is one meter. The VR-setup also assumes that one unit is one meter. Therefore all models should be designed in such a way that one unit is equal to one meter.
