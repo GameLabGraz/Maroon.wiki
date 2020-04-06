@@ -14,4 +14,5 @@
 
 **Workflow**\
 [:link: Git](./Git)\
+[:label: Labels](./Labels)\
 [:interrobang: Issues and Progress](./Issues-and-Progress)
