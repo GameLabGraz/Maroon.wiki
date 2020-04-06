@@ -13,13 +13,6 @@ Issues are used to track ideas, enhancements, tasks or bugs for work on Maroon. 
 Issues can also be assigned to other users, tagged with labels for quicker searching and grouped together with milestones.
 
 ## Labels
-TODO: Upate with new labels and add short descriptions which label is used in which situations.
-* action
-* defect
-* feature
-* enhancement
-* duplicate
-* question
-* help wanted
+Labels are used to categorize issues. An overview of the labels can be found [here](https://github.com/GamesResearchTUG/Maroon/labels).
 
 ***
