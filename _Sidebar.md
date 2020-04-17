@@ -12,6 +12,9 @@
 [:art: Materials](./Materials)\
 [:moyai: 3D Models](./3D-Models)
 
+**Project**\
+[:game_die: Generated laboratory](./Generated-laboratory)\
+
 **Workflow**\
 [:link: Git](./Git)\
 [:interrobang: Issues and Progress](./Issues-and-Progress)
