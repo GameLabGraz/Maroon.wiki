@@ -12,7 +12,7 @@
 [:art: Materials](./Materials)\
 [:moyai: 3D Models](./3D-Models)
 
-**Project**\
+**Documentation**\
 [:factory: Generated laboratory](./Generated-laboratory)
 
 **Workflow**\
