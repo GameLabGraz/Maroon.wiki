@@ -2,6 +2,10 @@
 [:house: Home](./)\
 [:bookmark_tabs: Software versions](./Software-versions)
 
+**Workflow**\
+[:link: Git](./Git)\
+[:interrobang: Issues and Progress](./Issues-and-Progress)
+
 **Conventions**\
 [:speech_balloon: Naming things](./Naming-things)\
 [:card_file_box: Folder structure](./Folder-structure)\
@@ -14,7 +18,3 @@
 
 **Documentation**\
 [:factory: Generated laboratory](./Generated-laboratory)
-
-**Workflow**\
-[:link: Git](./Git)\
-[:interrobang: Issues and Progress](./Issues-and-Progress)
