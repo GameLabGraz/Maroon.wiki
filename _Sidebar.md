@@ -13,7 +13,7 @@
 [:moyai: 3D Models](./3D-Models)
 
 **Project**\
-[:game_die: Generated laboratory](./Generated-laboratory)\
+[:factory: Generated laboratory](./Generated-laboratory)\
 
 **Workflow**\
 [:link: Git](./Git)\
