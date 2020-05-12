@@ -12,6 +12,6 @@ All elements of the preview should be children of this game object. An entry poi
 ***
 ## Adding an experiment preview to the laboratory
 
-If an experiment preview should be added to the laboratory it WIP
+There is a script attached to the game object `SegmentBuilder` in the prefab `scenes/Laboratory/Prefabs/preLaboratory` that places experiment previews in the laboratory. The previews to be displayed can be dragged into the array `Prefabs Experiment Preview`.
 
 ***
