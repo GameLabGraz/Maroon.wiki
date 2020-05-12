@@ -5,3 +5,7 @@ If your script/shader visualizes or interacts with a 3d object it should not dep
 [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
 ***
+
+For scripts we use UNIX style line endings (LF terminated)
+
+***
