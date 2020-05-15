@@ -14,7 +14,7 @@
 [:page_with_curl: Scripts](./Scripts)\
 [:sunrise_over_mountains: Scenes](./Scenes)\
 [:art: Materials](./Materials)\
-[:moyai: 3D Models](./3D-Models)
+[:moyai: 3D Models](./3D-Models)\
 [:abc: Typography](./Typography)
 
 **Documentation**\
