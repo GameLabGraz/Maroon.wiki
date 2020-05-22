@@ -1,3 +1,10 @@
 ***
-WIP
+## Configuration
+ 
+    [mergetool "unityyamlmerge"]
+    trustExitCode = false
+    cmd = 'C:\Program Files\Unity\Editor\Data\Tools\UnityYAMLMerge.exe' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
+
+## Handling a merge conflict
+
 ***
