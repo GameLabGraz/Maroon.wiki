@@ -43,6 +43,9 @@ In TortoiseGit merge tools can be defined per file type, under `TortoiseGit Sett
 
     C:\<path-to-unity-install-folder>\Editor\Data\Tools\UnityYAMLMerge.exe merge -p %base %theirs %mine %merged
 
+### Config for merge tool (for step 4)
+The above configuration does not work if the Unity yaml merge tool does not succeed in automatically merging the files, which seems to happen often. Therefore it needs to be configured to open another merge tool the developer can use to manually review the changes. It is possible to add any tool that supports three way merges (base, local, upstream) with a separate output file, here is the configuration for TortoiseGit:
+
 
 
 
