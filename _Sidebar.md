@@ -3,7 +3,8 @@
 [:bookmark_tabs: Software versions](./Software-versions)
 
 **Workflow**\
-[:link: Git](./Git)\
+[:link: Git workflow](./Git-workflow)\
+[:warning: Merge conflicts](./Merge-conflicts)\
 [:interrobang: Issues and Progress](./Issues-and-Progress)
 
 **Conventions**\
