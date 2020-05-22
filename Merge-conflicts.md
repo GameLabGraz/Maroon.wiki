@@ -26,9 +26,7 @@ Here are the steps of a merge process for scenes in order to understand why the 
 
 ## Local Configuration (manual config for each installation of Unity)
 
-### Config for initiation from tortoise git
-
-### Config for initiation from command line (
+### Config for initiation from command line (for step 3)
 In the file `.git/config` it can (optionally, recommended) be configured that the merge tool does not store backup files because there can be many of them:
 
     [mergetool]
@@ -39,6 +37,14 @@ For being able to merge with git from the commandline the unity merge tool needs
     [mergetool "unityyamlmerge"]
 	    trustExitCode = false
 	    cmd = "C:\<path-to-unity-install-folder>\Editor\Data\Tools\UnityYAMLMerge.exe" merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
+
+### Config for initiation from tortoise git (for steps 1-3)
+In TortoiseGit merge tools can be defined per file type, under `TortoiseGit Settings > Diff Viewer > Merge Tool > Advanced` one can `Add...` tools for the file type `.unity`, `.prefab` and `.asset`. In the program field the path to the Unity yaml merge tool has to be added:
+
+    C:\<path-to-unity-install-folder>\Editor\Data\Tools\UnityYAMLMerge.exe merge -p %base %theirs %mine %merged
+
+
+
 
 ## Handling a merge conflict
 
