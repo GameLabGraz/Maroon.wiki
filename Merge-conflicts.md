@@ -1,5 +1,6 @@
 ***
-## Project Configuration (already configured)
+
+## General project configuration (already configured)
 
 .meta files must be visible to avoid broken object references:\
 `Project Settings > Version Control > Mode: “Visible Meta Files”`
@@ -13,7 +14,7 @@ Git does not understand the semantics of scenes and prefab files, therefore it m
     *.prefab binary
     *.asset binary
 
-## Local Configuration (manual config for each installation of Unity)
+## Merge process
 
 Here are the steps of a merge process for scenes in order to understand why the config is needed:
 1. Git merge is initiated form command line or graphical application
@@ -23,7 +24,7 @@ Here are the steps of a merge process for scenes in order to understand why the 
 5. Developer resolves conflicts and saves merged file
 6. Results can be inspected and the merge can be completed
 
-###
+## Local Configuration (manual config for each installation of Unity)
 
 ### Config for initiation from tortoise git
 
