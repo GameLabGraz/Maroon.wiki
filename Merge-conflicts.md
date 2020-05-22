@@ -24,7 +24,7 @@ For being able to merge with git from the commandline the unity merge tool needs
 
     [mergetool "unityyamlmerge"]
 	    trustExitCode = false
-	    cmd = "C:\<path-to-unity-install-folder\Editor\Data\Tools\UnityYAMLMerge.exe" merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
+	    cmd = "C:\<path-to-unity-install-folder>\Editor\Data\Tools\UnityYAMLMerge.exe" merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
 
 ## Handling a merge conflict
 
