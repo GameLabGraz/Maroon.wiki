@@ -15,6 +15,19 @@ Git does not understand the semantics of scenes and prefab files, therefore it m
 
 ## Local Configuration (manual config for each installation of Unity)
 
+Here are the steps of a merge process for scenes in order to understand why the config is needed:
+1. Git merge is initiated form command line or graphical application
+2. Merge conflict occurs
+3. Unity yaml merge is started and structures files for merge
+4. Unity yaml merge automatically opens other merge tool if it cannot resolve all conflicts
+5. Developer resolves conflicts and saves merged file
+6. Results can be inspected and the merge can be completed
+
+###
+
+### Config for initiation from tortoise git
+
+### Config for initiation from command line
 In the file `.git/config` it can (optionally, recommended) be configured that the merge tool does not store backup files because there can be many of them:
 
     [mergetool]
