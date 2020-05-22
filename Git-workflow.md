@@ -31,13 +31,6 @@
 * git commit -amend
 * git squash
 
-## Merge conflicts
- 
-    [mergetool "unityyamlmerge"]
-    trustExitCode = false
-    cmd = 'C:\Program Files\Unity\Editor\Data\Tools\UnityYAMLMerge.exe' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
-
-
 ## Pull Request
 [Pull requests](https://help.github.com/articles/about-pull-requests/) let you tell others about changes you've pushed to the repository. Once a pull request is sent, interested parties can review the set of changes, discuss potential modifications, and even push follow-up commits if necessary.
 
