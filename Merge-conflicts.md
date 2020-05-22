@@ -59,4 +59,11 @@ Directly underneath them the merge tool to open can be specified:
 
 ## Handling a merge conflict
 
+1. Git merge is initiated from command line or graphical application: `git merge develop` or start merge with TortoiseGit and jump to step 4
+2. Merge conflict occurs
+3. Developer starts Unity yaml merge, the tool structures files for merge: `git mergetool --tool=unityyamlmerge`
+4. Unity yaml merge automatically opens other merge tool if it cannot resolve all conflicts
+5. Developer resolves conflicts and saves merged file: Choose what version to use, save and close the merge tool
+6. Results can be inspected and the merge can be completed: Open the Unity project, check if everything works. Then, resolve the merge by accepting the new scene file. Commit and push the changes.
+
 ***
