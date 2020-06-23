@@ -3,7 +3,7 @@
 ## Blender
 | Name    | Version    | Download           |
 |---------|------------|--------------------|
-| Blender | 2.82a      | [Blender]          |
+| Blender | 2.83       | [Blender]          |
 
 [Blender]: https://www.blender.org/download/
 
