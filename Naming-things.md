@@ -7,6 +7,7 @@ Assets are named in `camelCase` with a prefix according to this table:
 | Prefix | Asset type | Example                |
 |--------|------------|------------------------|
 | mat    | Material   | matFloor               |
+| sdr    | Shader     | sdrEquipotentialLine   |
 | scr    | Script     | scrCollisionController |
 | scn    | Scene      | scnLaboratory          |
 | pre    | Prefab     | preMagnet              |
