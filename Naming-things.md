@@ -6,6 +6,7 @@ Assets are named in `camelCase` with a prefix according to this table:
 
 | Prefix | Asset type | Example                |
 |--------|------------|------------------------|
+| aud    | Audio      | audElectricity         |
 | mat    | Material   | matFloor               |
 | sdr    | Shader     | sdrEquipotentialLine   |
 | scr    | Script     | scrCollisionController |
