@@ -3,7 +3,7 @@
 ## Setup
 Some of the 3rd party components need their files to have a certain hash, therefore git (for Windows) needs to be configured to not change the line endings of those files when checking them out. The best way to achieve this is to configure git to "Checkout as-is, commit as-is".
 
-[[images/git-line-engings.png]]
+[[images/git-line-endings.png]]
 
 ## Overview
 * Protected branches: master, develop
