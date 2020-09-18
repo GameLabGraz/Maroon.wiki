@@ -3,7 +3,7 @@
 ## Blender
 | Name    | Version    | Download           |
 |---------|------------|--------------------|
-| Blender | 2.83       | [Blender]          |
+| Blender | 2.90       | [Blender]          |
 
 [Blender]: https://www.blender.org/download/
 
@@ -12,7 +12,7 @@
 ## Unity
 | Name  | Version     | Download           |
 |-------|-------------|--------------------|
-| Unity | 2018.4.24f1 | [Unity]            |
+| Unity | 2019.4.10f1 | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
