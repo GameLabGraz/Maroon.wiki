@@ -14,7 +14,7 @@ The contents of this game object help positioning the preview. A reference indic
 All elements of the preview should be children of this game object. An entry point to the experiment can be provided by placing the prefab `Assets/0Refactored/scenes/laboratory/prefabs/InfoSign/InfoSign` and linking the corresponding scenes in the attached script.
 
 ***
-## Adding an experiment preview to the laboratory
+## Adding an experiment preview to a laboratory
 
 The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks. The blocks that are displayed are selected based on the scene categories in the [SceneManager](./Scripts).
 
