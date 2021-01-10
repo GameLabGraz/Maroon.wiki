@@ -1,7 +1,7 @@
 ***
 ## Creating a new LaboratoryBlock
 
-Creating a prefab variant of the prefab `Assets/0Refactored/scenes/laboratory/prefabs/LaboratoryBlock/LaboratoryBlock` is the first step of building a new LaboratoryBlock (i.e. a preview of an experiment that can be placed inside any auto-generated laboratory). The LaboratoryBlock of an experiment (PrefabVariant of LaboratoryBlock) has to be placed at `experiments/<ExperimentName>/Resources/<ExperimentName>.laboratoryblock`.
+Creating a prefab variant of the prefab `Assets/0Refactored/scenes/laboratory/prefabs/LaboratoryBlock/LaboratoryBlock` is the first step of building a new LaboratoryBlock. A LaboratoryBlock is a preview of an experiment that can be placed inside any auto-generated laboratory. The LaboratoryBlock of an experiment has to be placed at `experiments/<ExperimentName>/Resources/<ExperimentName>.laboratoryblock`.
 
 The experiment templates folder `Assets/0Refactored/scenes/templates/` already contains a template for the LaboratoryBlock. If the experiment folder is a copy of the templates folder, all necessary files should already be created and just need to be renamed.
 
