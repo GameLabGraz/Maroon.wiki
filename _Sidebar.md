@@ -20,6 +20,3 @@
 
 **Documentation**\
 [:factory: Generated laboratory](./Generated-laboratory)
-
-**Misc**\
-[:bulb: Ideas](./Ideas)
