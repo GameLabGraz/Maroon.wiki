@@ -12,10 +12,13 @@ The BootstrappingManager is responsible for setting up Maroon. It handles initia
 The SceneManager (in conjunction with the CustomSceneAsset, SceneCategory and SceneType) is responsible for handling tasks related to scenes in Maroon, including finding scene categories, scene assets, loading scenes, and keeping track of previously loaded scenes. In the prefab of the SceneManager the scenes are assigned to scene categories. The laboratories are generated according to these scene categories.
 
 ### LanguageManager
+The LanguageManager is responsible for the localization of Maroon. It is *not* a global entity yet and has to be converted.
 
 ### SoundManager
+The SoundManager is responsible for audio settings, common sound effects and common music in Maroon. It is *not* a global entity yet and has to be converted.
 
 ### WebGLURlParameterReader
+The WebGLURlParameterReader is responsible for reading the parameters of the URL in the WebGL build. It is not a typical global entity, as it is implemented as a JavaScript plugin and a static function to communicate with the JS plugin.
 
 ***
 If your script/shader visualizes or interacts with a 3d object it should not depend on the positioning and rotation of the object, it should work if the object is re-positioned and rotated.
