@@ -1,11 +1,15 @@
 ***
 ## Global Entities
+Global entities are prefabs accompanied by scripts that get loaded in every scene. All global entities should be singletons, so that there can only be one instance of them. Global entities are also not re-loaded on every scene load. If loaded once, they stay active until Maroon gets closed.
 
 ### GlobalEntityLoader
+The `GlobalEntities` prefab has to be placed in every scene that should automatically load all global entities. The 
 
 ### BootstrappingManager
 
 ### SceneManager
+
+### LanguageManager
 
 ### SoundManager
 
