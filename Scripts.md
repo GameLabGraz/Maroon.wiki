@@ -23,8 +23,8 @@ The SoundManager is responsible for audio settings, common sound effects and com
 ### NetworkManager
 The NetworkManager is responsible for the networking (multiplayer, communication with the list server and other players) in Maroon. It is **not** a global entity that is loaded automatically yet and has to be converted.
 
-### WebGLURlParameterReader
-The WebGLURlParameterReader is responsible for reading the parameters of the URL in the WebGL build. It is not a typical global entity, as it is implemented as a JavaScript plugin and a static function to communicate with the JS plugin.
+### WebGLUrlParameterReader
+The WebGLUrlParameterReader is responsible for reading the parameters of the URL in the WebGL build. It is not a typical global entity, as it is implemented as a JavaScript plugin and a static function to communicate with the JS plugin.
 
 ***
 
