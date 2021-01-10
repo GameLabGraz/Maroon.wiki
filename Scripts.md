@@ -6,8 +6,10 @@ Global entities are prefabs accompanied by scripts that are loaded in every scen
 The `GlobalEntities` prefab has to be placed in every scene that should automatically load all global entities. The `GlobalEntityLoader` is responsible for instantiating the global entities.
 
 ### BootstrappingManager
+The BootstrappingManager is responsible for setting up Maroon. It handles initial tasks such as detecting the VR state, checking the URL parameters in the WebGL build or loading the first scene after the bootstrapping scene.
 
 ### SceneManager
+The Scene
 
 ### LanguageManager
 
