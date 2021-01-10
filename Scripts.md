@@ -9,7 +9,7 @@ The `GlobalEntities` prefab has to be placed in every scene that should automati
 The BootstrappingManager is responsible for setting up Maroon. It handles initial tasks such as detecting the VR state, checking the URL parameters in the WebGL build or loading the first scene after the bootstrapping scene.
 
 ### SceneManager
-The Scene
+The SceneManager (in conjunction with the CustomSceneAsset, SceneCategory and SceneType) is responsible for handling tasks related to scenes in Maroon, including finding scene categories, scene assets, loading scenes, and keeping track of previously loaded scenes. In the prefab of the SceneManager the scenes are assigned to scene categories. The laboratories are generated according to these scene categories.
 
 ### LanguageManager
 
