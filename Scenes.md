@@ -1,6 +1,6 @@
 ***
 
-There is a prefab planned that already contains the basic scene setup. Stay tuned.
+The folder `Assets/0Refactored/scenes/templates/` contains scenes and resources that are a good starting point for new experiments.
 
 ***
 
