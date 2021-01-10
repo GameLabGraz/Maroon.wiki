@@ -1,17 +1,17 @@
 ***
 ## Creating a new experiment preview
 
-Creating a prefab variant of the prefab `Assets/0Refactored/scenes/laboratory/prefabs/LaboratoryBlock/LaboratoryBlock` is the first step of building a new LaboratoryBlock (i.e. a preview of an experiment that can be placed inside any auto-generated laboratory). The prefab contains two game objects:
+Creating a prefab variant of the prefab `Assets/0Refactored/scenes/laboratory/prefabs/LaboratoryBlock/LaboratoryBlock` is the first step of building a new LaboratoryBlock (i.e. a preview of an experiment that can be placed inside any auto-generated laboratory). The LaboratoryBlock of an experiment (PrefabVariant of LaboratoryBlock) has to be placed at `experiments/<ExperimentName>/Resources/<ExperimentName>.laboratoryblock` The prefab contains two game objects:
 
 ### EditorOnly
 The contents of this game object help positioning the preview. A reference indicates how the player will be able to walk along the preview. A template consisting of floor and wall indicates how much space is available for placing items. Note that there might appear windows on the wall that are not placed in this preview. All of those elements will not be visible in the generated laboratory.
 
 ### ExperimentPreview
-All elements of the preview should be children of this game object. An entry point to the experiment can be provided by placing the prefab `scenes/Laboratory/Prefabs/InfoSign/InfoSign` and linking the corresponding scenes in the attached script.
+All elements of the preview should be children of this game object. An entry point to the experiment can be provided by placing the prefab `Assets/0Refactored/scenes/laboratory/prefabs/InfoSign/InfoSign` and linking the corresponding scenes in the attached script.
 
 ***
 ## Adding an experiment preview to the laboratory
 
-There is a script attached to the game object `SegmentBuilder` in the prefab `scenes/Laboratory/Prefabs/preLaboratory` that places experiment previews in the laboratory. The previews to be displayed can be dragged into the array `Prefabs Experiment Preview`.
+The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks. The previews to be displayed can be dragged into the array `Prefabs Experiment Preview`.
 
 ***
