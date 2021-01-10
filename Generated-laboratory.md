@@ -16,6 +16,6 @@ All elements of the preview should be children of this game object. An entry poi
 ***
 ## Adding a LaboratoryBlock to a laboratory
 
-The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks. The blocks that are displayed are selected based on the scene categories in the [SceneManager](./Scripts).
+The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks automatically. The blocks that are displayed are selected based on the scene categories in the [SceneManager](./Scripts).
 
 ***
