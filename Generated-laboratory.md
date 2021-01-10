@@ -16,6 +16,6 @@ All elements of the preview should be children of this game object. An entry poi
 ***
 ## Adding an experiment preview to the laboratory
 
-The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks. The previews to be displayed can be dragged into the array `Prefabs Experiment Preview`.
+The SegmentBuilder of the laboratory prefab arranges the LaboratoryBlocks. The blocks that are displayed are selected based on the scene categories in the SceneManager.
 
 ***
