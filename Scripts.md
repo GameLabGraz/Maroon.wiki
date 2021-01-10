@@ -20,7 +20,7 @@ The LanguageManager is responsible for the localization of Maroon. It is **not**
 ### SoundManager
 The SoundManager is responsible for audio settings, common sound effects and common music in Maroon. It is **not** a global entity that is loaded automatically yet and has to be converted.
 
-## NetworkManager
+### NetworkManager
 The NetworkManager is responsible for the networking (multiplayer, communication with the list server and other players) in Maroon. It is **not** a global entity that is loaded automatically yet and has to be converted.
 
 ### WebGLURlParameterReader
