@@ -8,6 +8,6 @@ https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalizatio
 
 ***
 
-For scripts we use UNIX style line endings (LF terminated)
+For scripts we use UNIX style line endings (LF terminated) NOTE: Maybe not? The unity standard seems to have changed here since v2019
 
 ***
