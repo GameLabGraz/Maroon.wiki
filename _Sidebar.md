@@ -13,7 +13,7 @@
 [:package: Including components](./Including-components)
 
 [:page_with_curl: Scripts](./Scripts)\
-[:sunrise_over_mountains: Scenes](./Scenes)\
+[:sunrise_over_mountains: Scene Layout](./Scene-layout)\
 [:art: Materials](./Materials)\
 [:moyai: 3D Models](./3D-Models)\
 [:abc: Typography](./Typography)
