@@ -11,14 +11,16 @@ The BootstrappingManager is responsible for setting up Maroon. It handles initia
 ### SceneManager
 The SceneManager (in conjunction with the CustomSceneAsset, SceneCategory and SceneType) is responsible for handling tasks related to scenes in Maroon, including finding scene categories, scene assets, loading scenes, and keeping track of previously loaded scenes. In the prefab of the SceneManager the scenes are assigned to scene categories. The laboratories are generated according to these scene categories.
 
+Note: The CustomSceneAsset was created because the Unity scene asset is only available in the editor, so it is not usable in the player. The CustomSceneAsset is just a PropertyDrawer. That means that the equal operator will not work. Compare the name or path property of the CustomSceneAsset instead!
+
 ### GameManager
-The GameManager should be responsible for basic global game states. Unfortunately it is a conglomerate of things that should either be moved to one of the other managers or deleted because it is not in use anymore. Furthermore it is **not** a global entity that is loaded automatically yet and has to be converted.
+The GameManager should be responsible for basic global game states. Unfortunately it is a conglomerate of things that should either be moved to one of the other managers or deleted because it is not in use anymore.
 
 ### LanguageManager
 The LanguageManager is responsible for the localization of Maroon. It is **not** a global entity yet and has to be converted.
 
 ### SoundManager
-The SoundManager is responsible for audio settings, common sound effects and common music in Maroon. It is **not** a global entity that is loaded automatically yet and has to be converted.
+The SoundManager is responsible for audio settings, common sound effects and common music in Maroon.
 
 ### NetworkManager
 The NetworkManager is responsible for the networking (multiplayer, communication with the list server and other players) in Maroon. It is **not** a global entity that is loaded automatically yet and has to be converted.
