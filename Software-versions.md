@@ -12,7 +12,7 @@
 ## Unity
 | Name  | Version     | Download           |
 |-------|-------------|--------------------|
-| Unity | 2019.4.10f1 | [Unity]            |
+| Unity | 2019.4.19f1 | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
