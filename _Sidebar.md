@@ -19,5 +19,5 @@
 [:abc: Typography](./Typography)
 
 **Documentation**\
-[:factory: Generated laboratory](./Generated-laboratory)
+[:factory: Generated laboratory](./Generated-laboratory) \
 [:family: Multi-User](./Multi-User)
