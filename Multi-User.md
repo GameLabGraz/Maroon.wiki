@@ -13,7 +13,7 @@ Unfortunately, not all user inputs trigger an event that you can capture using a
 ## Guideline for Adding Multi-User Support
 We created the following list, that outlines all actions that you have to take, to enable multi-user support for an experiment:
 
-1. Derive from the \textit{ExperimentNetworkSync} base class and implement
+1. Derive from the _ExperimentNetworkSync_ base class and implement
     1. all user input fields as serialized fields.
     2. the corresponding listeners using the provided _SyncEvent_ methods.
     3. the action methods triggered by the listeners.
