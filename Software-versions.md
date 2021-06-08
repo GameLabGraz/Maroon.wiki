@@ -1,18 +1,9 @@
 ***
 
-## Blender
-| Name    | Version    | Download           |
-|---------|------------|--------------------|
-| Blender | 2.90       | [Blender]          |
-
-[Blender]: https://www.blender.org/download/
-
-***
-
 ## Unity
 | Name  | Version     | Download           |
 |-------|-------------|--------------------|
-| Unity | 2019.4.19f1 | [Unity]            |
+| Unity | 2019.4.24f1 | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
@@ -24,10 +15,19 @@
 
 ***
 
+## Network SDKs
+
+| Name           | Version    | Download             |
+|----------------|------------|----------------------|
+| Mirror         | 16.9.0      | [Mirror Plugin]     |
+
+[Mirror Plugin]: https://github.com/vis2k/Mirror/releases/download/v16.9.0/Mirror-16.9.0.unitypackage
+
+
 ## VR SDKs
 
-| Name           | Version    | Download             | Notes |
-|----------------|------------|----------------------|-------|
+| Name           | Version    | Download             |
+|----------------|------------|----------------------|
 | SteamVR        | 1.2.3      | [SteamVR Plugin]     |
 | VRTK           | 3.3.0      | [VRTK Plugin]        |
 | HTC Vive       |            | [HTC Vive]           |
