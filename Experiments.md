@@ -2,7 +2,7 @@
 
 | Name      | PC Version Exists  | PC Version Has Network-Multiplayer | VR Version Exists  | VR Version Has Network-Multiplayer |
 |-----------|--------------------|------------------------------------|--------------------|------------------------------------|
-| Capacitor | :x:                |                                    | ✅ : |                                    | 
+| Capacitor | :x:                |                                    | :white_check_mark: |                                    | 
 
 
 ***
