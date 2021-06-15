@@ -2,7 +2,19 @@
 
 | Name      | PC Version Exists  | PC Version Has Network-Multiplayer | VR Version Exists  | VR Version Has Network-Multiplayer |
 |-----------|--------------------|------------------------------------|--------------------|------------------------------------|
-| Capacitor | :x:                |                                    | :heavy_check_mark: |                                    | 
+| Capacitor   | :x:                |                                    | :heavy_check_mark: |                                    |
+| CoulombsLaw |||||
+| FallingCoil |||||
+| FaradaysLaw |||||
+| HuygensPrinciple |||||
+| Magnets |||||
+| Pendulum |||||
+| PointWave |||||
+| SortingAlgorithms |||||
+| TitrationExperiment |||||
+| VanDeGraaffBalloon |||||
+| VanDeGraaffGenerator |||||
+| Whiteboard |||||
 
 
 ***
