@@ -10,8 +10,6 @@
 
 [[images/unity_upgrade_plan.png ]]
 
-***
-
 ## SDKs
 
 | Type | Name           | Version    | Location                                           | Download/Link                       |
