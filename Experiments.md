@@ -14,8 +14,10 @@
 | Titration            | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :x:                           | :x:                                |
 | VanDeGraaffBalloon   | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | VanDeGraaffGenerator | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
-| Whiteboard           | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :heavy_check_mark: (refactor) | :x:                                |
+| Whiteboard :truck:   | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :heavy_check_mark: (refactor) | :x:                                |
 
+:wastebasket: = Experiment is deprecated and should be removed
+:truck:       = Experiment is deprecated, content should be moved to other experiments
 
 ***
 
