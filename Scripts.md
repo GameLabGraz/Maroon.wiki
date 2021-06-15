@@ -4,7 +4,7 @@
 * If a script/shader visualizes or interacts with a 3d object, the script/shader should not depend on a (hard-coded) positioning and rotation of the object. It should work even if the object is re-positioned and rotated within the experiment room.
 
 * Scripts use UNIX style line endings (LF terminated)
-> :warning: **Deprecated**: This was decided based on what Unity used for their default scripts, this seems to have changed since v2019. This needs to be revisited.
+> :warning: **Deprecated**: The line ending type was decided based on what was used in Unity default scripts, this seems to have changed since v2019. This needs to be revisited.
 
 ## Global Entities
 Global entities are prefabs accompanied by scripts that are loaded in every scene. All global entities should be singletons, so that there can only be one instance of them. Global entities are also not re-loaded on every scene load. If loaded once, they stay active until Maroon gets closed.
