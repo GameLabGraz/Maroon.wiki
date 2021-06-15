@@ -1,13 +1,8 @@
 ***
 
-| Name | PC Version Exists | PC Version Has Network-Multiplayer | VR Version Exists | VR Version Has Network-Multiplayer |
-|------|-------------------|------------------------------------|-------------------|------------------------------------|
-| test |                   |                                    |                   |                                    | 
-
-
-| Name  | Version     | Download/Link      |
-|-------|-------------|--------------------|
-| Unity | 2019.4.24f1 | [Unity]            |
+| Name      | PC Version Exists  | PC Version Has Network-Multiplayer | VR Version Exists  | VR Version Has Network-Multiplayer |
+|-----------|--------------------|------------------------------------|--------------------|------------------------------------|
+| Capacitor | :x:                |                                    | :white_check_mark: |                                    | 
 
 
 ***
