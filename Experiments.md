@@ -7,14 +7,14 @@
 | FallingCoil          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | FaradaysLaw          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | HuygensPrinciple     | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
-| Magnets (deprecated) | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| Magnets :wastebasket:| :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | Pendulum             | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | PointWave            | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | SortingAlgorithms    | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
-| Titration            | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| Titration            | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :x:                           | :x:                                |
 | VanDeGraaffBalloon   | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | VanDeGraaffGenerator | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
-| Whiteboard           | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| Whiteboard           | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :heavy_check_mark: (refactor) | :x:                                |
 
 
 ***
