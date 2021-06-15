@@ -17,6 +17,7 @@
 [:sunrise_over_mountains: Scene Layout](./Scene-layout)\
 [:art: Materials](./Materials)\
 [:moyai: 3D Models](./3D-Models)\
+[:sound: Audio](./Audio)\
 [:abc: Typography](./Typography)
 
 **Documentation**\
