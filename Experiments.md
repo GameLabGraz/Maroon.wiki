@@ -7,7 +7,7 @@
 | FallingCoil          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | FaradaysLaw          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | HuygensPrinciple     | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
-| Magnets              | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| Magnets (deprecated) | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | Pendulum             | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | PointWave            | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
 | SortingAlgorithms    | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
