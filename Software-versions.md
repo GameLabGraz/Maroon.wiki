@@ -19,7 +19,7 @@
 
 | Name           | Version    | Location                                      | Download             |
 |----------------|------------|-----------------------------------------------|----------------------|
-| Mirror         | 16.9.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror Plugin]      |
+| Mirror         | 17.3.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror Plugin]      |
 
 [Mirror Plugin]: https://github.com/vis2k/Mirror/releases/download/v16.9.0/Mirror-16.9.0.unitypackage
 
