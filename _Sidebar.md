@@ -1,6 +1,6 @@
 **General**\
 [:house: Home](./)\
-[:bookmark_tabs: Software versions](./Software-versions)
+[:bookmark_tabs: Software versions](./Software-versions)\
 [:microscope: Experiments](./Experiments)
 
 **Workflow**\
