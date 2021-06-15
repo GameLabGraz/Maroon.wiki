@@ -17,11 +17,11 @@
 
 ## SDKs
 
-| Type | Name           | Version    | Location                                      | Download/Link                       |
-|------|----------------|------------|-----------------------------------------------|-------------------------------------|
-| Net  | Mirror         | 17.3.0     | Assets/Vendor/Mirror<br/> Assets/ScriptTemplates/ | [Mirror GitHub], [Mirror Changelog] |
-| VR   | SteamVR        | 1.2.3      | TODO                                          | [SteamVR Plugin]                    |
-| VR   | VRTK           | 3.3.0      | TODO                                          | [VRTK Plugin]                       |
+| Type | Name           | Version    | Location                                           | Download/Link                       |
+|------|----------------|------------|----------------------------------------------------|-------------------------------------|
+| Net  | Mirror         | 17.3.0     | Assets/Vendor/Mirror/<br/> Assets/ScriptTemplates/ | [Mirror GitHub], [Mirror Changelog] |
+| VR   | SteamVR        | 1.2.3      | TODO                                               | [SteamVR Plugin]                    |
+| VR   | VRTK           | 3.3.0      | TODO                                               | [VRTK Plugin]                       |
 
 [Mirror Github]: https://github.com/vis2k/Mirror/releases/
 [Mirror Changelog]: https://mirror-networking.gitbook.io/docs/general/changelog
