@@ -1,6 +1,6 @@
 ***
 
-Folders and Files
+## Folders and Files
 
 * Top level directories are kebab-case
 * Directory names and filenames are PascalCase, e.g. MyFile.cs
@@ -16,14 +16,16 @@ Code
     For casing, a “word” is anything written without internal spaces, including acronyms. For example, MyRpc instead of MyRPC.
     Names of interfaces start with I, e.g. IInterface.
 
-Inspiration
+## Inspiration
 
+Mainly based on
+[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
+https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/ \
+https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
 
 https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md
 
 https://google.github.io/styleguide/csharp-style.html
 
-[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/ \
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
+
 ***
