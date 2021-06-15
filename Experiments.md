@@ -1,20 +1,20 @@
 ***
 
-| Name      | PC Version Exists  | PC Version Has Network-Multiplayer | VR Version Exists  | VR Version Has Network-Multiplayer |
-|-----------|--------------------|------------------------------------|--------------------|------------------------------------|
-| Capacitor   | :x:                |                                    | :heavy_check_mark: |                                    |
-| CoulombsLaw |||||
-| FallingCoil |||||
-| FaradaysLaw |||||
-| HuygensPrinciple |||||
-| Magnets |||||
-| Pendulum |||||
-| PointWave |||||
-| SortingAlgorithms |||||
-| TitrationExperiment |||||
-| VanDeGraaffBalloon |||||
-| VanDeGraaffGenerator |||||
-| Whiteboard |||||
+| Name                 | PC Version Exists  | PC Version Has Network-Multiplayer | VR Version Exists             | VR Version Has Network-Multiplayer |
+|----------------------|--------------------|------------------------------------|-------------------------------|------------------------------------|
+| Capacitor            | :x:                | :x:                                | :heavy_check_mark: (refactor) | :x:                                |
+| CoulombsLaw          | :heavy_check_mark: | :x:                                | :heavy_check_mark: (refactor) | :x:                                |
+| FallingCoil          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| FaradaysLaw          | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| HuygensPrinciple     | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| Magnets              | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| Pendulum             | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| PointWave            | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| SortingAlgorithms    | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| Titration            | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :x:                           | :x:                                |
+| VanDeGraaffBalloon   | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| VanDeGraaffGenerator | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
+| Whiteboard           | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 
 
 ***
