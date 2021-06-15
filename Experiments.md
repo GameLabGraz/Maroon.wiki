@@ -16,7 +16,7 @@
 | VanDeGraaffGenerator | :heavy_check_mark: | :heavy_check_mark: (refactor)      | :heavy_check_mark: (refactor) | :x:                                |
 | Whiteboard :truck:   | :heavy_check_mark: | :heavy_check_mark: (refactor) ???  | :heavy_check_mark: (refactor) | :x:                                |
 
-:wastebasket: = Experiment is deprecated and should be removed\
+:wastebasket: = Experiment is deprecated, and should be removed\
 :truck:       = Experiment is deprecated, content should be moved to other experiments
 
 ***
