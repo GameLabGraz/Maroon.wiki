@@ -1,3 +1,5 @@
+> :warning: **Deprecated**: We are currently updating Mirror, most information here is outdated
+
 With Jannik Hildebrandt's master thesis, a multi-user network was added to Maroon. This page explains where to look in case of errors and how to add multi-user support to existing or new experiments.
 
 # Network Implementation
