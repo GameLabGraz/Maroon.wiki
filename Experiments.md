@@ -1,6 +1,10 @@
+| Name | PC Version Exists | PC Version Has Network-Multiplayer | VR Version Exists | VR Version Has Network-Multiplayer |
+|------|-------------------|_-----------------------------------|-------------------|------------------------------------|
+
+
 ***
 
-This site contains experiment descriptions. They will be moved to the website after refactoring the experiments and creating new screenshots.
+The following section contains experiment descriptions. They will be moved to the website after refactoring the experiments and creating new screenshots.
 
 ***
 
