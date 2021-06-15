@@ -1,4 +1,11 @@
 ***
+## Guidelines
+
+* If a script/shader visualizes or interacts with a 3d object, the script/shader should not depend on a (hard-coded) positioning and rotation of the object. It should work even if the object is re-positioned and rotated within the experiment room.
+
+* Scripts use UNIX style line endings (LF terminated)
+> :warning: **Deprecated**: This was decided based on what Unity used for their default scripts, this seems to have changed since v2019. This needs to be revisited.
+
 ## Global Entities
 Global entities are prefabs accompanied by scripts that are loaded in every scene. All global entities should be singletons, so that there can only be one instance of them. Global entities are also not re-loaded on every scene load. If loaded once, they stay active until Maroon gets closed.
 
@@ -27,13 +34,5 @@ The NetworkManager is responsible for the networking (multiplayer, communication
 
 ### WebGLUrlParameterReader
 The WebGLUrlParameterReader is responsible for reading the parameters of the URL in the WebGL build. It is not a typical global entity, as it is implemented as a JavaScript plugin and a static function to communicate with the JS plugin.
-
-***
-
-If your script/shader visualizes or interacts with a 3d object it should not depend on the positioning and rotation of the object, it should work if the object is re-positioned and rotated.
-
-***
-
-For scripts we use UNIX style line endings (LF terminated) NOTE: Maybe not? The unity standard seems to have changed here since v2019
 
 ***
