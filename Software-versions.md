@@ -1,7 +1,7 @@
 ***
 
 ## Unity
-| Name  | Version     | Download           |
+| Name  | Version     | Download/Link      |
 |-------|-------------|--------------------|
 | Unity | 2019.4.24f1 | [Unity]            |
 
@@ -15,23 +15,16 @@
 
 ***
 
-## Network SDKs
+## SDKs
 
-| Name           | Version    | Location                                      | Download                            |
-|----------------|------------|-----------------------------------------------|-------------------------------------|
-| Mirror         | 17.3.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror GitHub], [Mirror Changelog] |
+| Type | Name           | Version    | Location                                      | Download/Link                       |
+|------|----------------|------------|-----------------------------------------------|-------------------------------------|
+| Net  | Mirror         | 17.3.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror GitHub], [Mirror Changelog] |
+| VR   | SteamVR        | 1.2.3      | TODO                                          | [SteamVR Plugin]                    |
+| VR   | VRTK           | 3.3.0      | TODO                                          | [VRTK Plugin]                       |
 
 [Mirror Github]: https://github.com/vis2k/Mirror/releases/
 [Mirror Changelog]: https://mirror-networking.gitbook.io/docs/general/changelog
-
-
-## VR SDKs
-
-| Name           | Version    | Download             |
-|----------------|------------|----------------------|
-| SteamVR        | 1.2.3      | [SteamVR Plugin]     |
-| VRTK           | 3.3.0      | [VRTK Plugin]        |
-
 [SteamVR Plugin]: https://github.com/ValveSoftware/steamvr_unity_plugin/releases/download/1.2.3/SteamVR.Plugin.unitypackage
 [VRTK Plugin]: https://github.com/thestonefox/VRTK/archive/3.3.0.zip
 
