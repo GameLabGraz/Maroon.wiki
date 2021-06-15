@@ -17,11 +17,12 @@
 
 ## Network SDKs
 
-| Name           | Version    | Location                                      | Download             |
-|----------------|------------|-----------------------------------------------|----------------------|
-| Mirror         | 17.3.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror Plugin]      |
+| Name           | Version    | Location                                      | Download                            |
+|----------------|------------|-----------------------------------------------|-------------------------------------|
+| Mirror         | 17.3.0     | Assets/Vendor/Mirror; Assets/ScriptTemplates/ | [Mirror GitHub], [Mirror Changelog] |
 
-[Mirror Plugin]: https://github.com/vis2k/Mirror/releases/download/v16.9.0/Mirror-16.9.0.unitypackage
+[Mirror Github]: https://github.com/vis2k/Mirror/releases/
+[Mirror Changelog]: https://mirror-networking.gitbook.io/docs/general/changelog
 
 
 ## VR SDKs
