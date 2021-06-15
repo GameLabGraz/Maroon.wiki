@@ -2,10 +2,10 @@
 
 Folders and Files
 
-    Top level folders are named in `kebab-case`, asset folders use `PascalCase`.
-    Filenames and directory names are PascalCase, e.g. MyFile.cs.
-    Where possible the file name should be the same as the name of the main class in the file, e.g. MyClass.cs.
-    In general, prefer one core class per file.
+* Top level directories are kebab-case
+* Directory names and filenames are PascalCase, e.g. MyFile.cs
+* Where possible the file name should be the same as the name of the main class in the file, e.g. MyClass.cs
+* In general, prefer one core class per file.
 
 Code
 
