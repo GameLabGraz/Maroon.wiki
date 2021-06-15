@@ -32,16 +32,6 @@ The WebGLUrlParameterReader is responsible for reading the parameters of the URL
 
 If your script/shader visualizes or interacts with a 3d object it should not depend on the positioning and rotation of the object, it should work if the object is re-positioned and rotated.
 
-
-
-https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md
-
-https://google.github.io/styleguide/csharp-style.html
-
-[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
-
 ***
 
 For scripts we use UNIX style line endings (LF terminated) NOTE: Maybe not? The unity standard seems to have changed here since v2019
