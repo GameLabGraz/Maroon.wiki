@@ -1,4 +1,3 @@
-***
 > :warning: **Deprecated**: Conventions are currently not consistent, information on this page is incorrect
 
 ## Folders and Files
