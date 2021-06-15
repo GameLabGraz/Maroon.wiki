@@ -1,15 +1,12 @@
 ***
 
 ## Unity
+
 | Name  | Version     | Download/Link      |
 |-------|-------------|--------------------|
 | Unity | 2019.4.24f1 | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
-
-***
-
-## Unity Upgrade Plan
 
 [[images/unity_upgrade_plan.png ]]
 
