@@ -12,9 +12,9 @@
 
 ## Programs
 
-| Name    | Version    | Location                                           | Download/Link            |
+| Name    | Version    | Notes                                              | Download/Link            |
 |---------|------------|----------------------------------------------------|--------------------------|
-| Git     | 2.32.0     | Assets/Vendor/Mirror/<br/> Assets/ScriptTemplates/ | [Git]                    |
+| Git     | 2.32.0     | For downloading plugins via Git                    | [Git]                    |
 
 [Git]: https://git-scm.com/downloads
 
