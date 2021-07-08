@@ -10,6 +10,14 @@
 
 [[images/unity_upgrade_plan.png ]]
 
+## Programs
+
+| Name    | Version    | Location                                           | Download/Link            |
+|---------|------------|----------------------------------------------------|--------------------------|
+| Git     | 2.32.0     | Assets/Vendor/Mirror/<br/> Assets/ScriptTemplates/ | [Git]                    |
+
+[Git]: https://git-scm.com/downloads
+
 ## SDKs
 
 | Type | Name           | Version    | Location                                           | Download/Link                       |
