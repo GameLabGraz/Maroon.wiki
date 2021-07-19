@@ -9,7 +9,7 @@
 
 ## Word Choice
 
-* DO choose easily readable identifier names. For example, a property named HorizontalAlignment is more English-readable than AlignmentHorizontal.
+* ✔️ DO choose easily readable identifier names. For example, a property named HorizontalAlignment is more English-readable than AlignmentHorizontal.
 
 ## Capitalization Conventions
 
