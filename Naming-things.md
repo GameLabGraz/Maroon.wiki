@@ -18,7 +18,7 @@ Code
 
 ## Inspiration
 
-These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/)\
+These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/) \
 
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
 
