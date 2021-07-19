@@ -18,10 +18,13 @@ Code
 
 ## Inspiration
 
-These conventions are mainly based on
-[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/ \
+These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/)\
+
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
+
+[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
+ \
+
 
 https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md
 
