@@ -3,11 +3,16 @@
 ## Folders and Files
 
 * Top level directories are kebab-case
-* Directory names and filenames are PascalCase, e.g. MyFile.cs
+* Directory names and file names are PascalCase, e.g. MyFile.cs
 * Where possible the file name should be the same as the name of the main class in the file, e.g. MyClass.cs
 * In general, prefer one core class per file
 
-Code
+## Capitalization Conventions
+
+* To differentiate words in an identifier, capitalize the first letter of each word in the identifier. Do not use underscores to differentiate words.
+* Capitalize the first character of each word (including acronyms over two letters in length), as shown in the following examples: `PropertyDescriptor`, `HtmlTag`
+
+## Code
 
     Names of classes, methods, enumerations, public fields, public properties, namespaces: PascalCase.
     Names of local variables, parameters: camelCase.
