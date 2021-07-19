@@ -40,7 +40,7 @@ The conventions for C# are also based on the Microsoft C# conventions:
 * [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 * [.NET C# Coding Style on GitHub](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
 
-Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
+Other popular conventions and guidelines (which are similar, but have some conflicting rules):
 * [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html)
 
 ## Note
