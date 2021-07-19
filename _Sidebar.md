@@ -21,5 +21,6 @@
 [:abc: Typography](./Typography)
 
 **Documentation**\
+[:video_game: Input](./Input) \
 [:factory: Generated laboratory](./Generated-laboratory) \
 [:family: Multiplayer](./Multiplayer)
