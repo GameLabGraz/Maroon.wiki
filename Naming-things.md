@@ -25,18 +25,9 @@ These are noteworthy pages of these guidelines:
 * [Naming Guidelines (Capitalization Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
 * [Naming Guidelines (General Naming Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
 
-
-
-
-https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
-
-[Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
- \
-
-
-https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md
-
-https://google.github.io/styleguide/csharp-style.html
-
+Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
+* [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+* [.NET C# Coding Style on GitHub](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
+* [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html)
 
 ***
