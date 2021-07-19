@@ -19,14 +19,20 @@ To differentiate words in an identifier, capitalize the first letter of each wor
 
 Capitalize the first character of each word (including acronyms over two letters in length), as shown in the following examples: `PropertyDescriptor`, `HtmlTag`
 
-## Code
+## C# Coding Style
+Names of classes, methods, enumerations, public fields, public properties, namespaces:\
+PascalCase
 
-    Names of classes, methods, enumerations, public fields, public properties, namespaces: PascalCase.
-    Names of local variables, parameters: camelCase.
-    Names of private, protected, internal and protected internal fields and properties: _camelCase.
-    Naming convention is unaffected by modifiers such as const, static, readonly, etc.
-    For casing, a “word” is anything written without internal spaces, including acronyms. For example, MyRpc instead of MyRPC.
-    Names of interfaces start with I, e.g. IInterface.
+
+Names of local variables, parameters:\
+camelCase
+
+Names of private, protected, internal and protected internal fields and properties:\
+_camelCase
+
+For casing, a “word” is anything written without internal spaces, including acronyms. For example, MyRpc instead of MyRPC.
+
+Names of interfaces start with I, e.g. IInterface.
 
 ## Inspiration
 
