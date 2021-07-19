@@ -18,7 +18,15 @@ Code
 
 ## Inspiration
 
-These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/) \
+These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/).
+
+These are noteworthy pages of these guidelines:
+* [Naming Guidelines Overview](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
+* [Naming Guidelines (Capitalization Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
+* [Naming Guidelines (General Naming Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
+
+
+
 
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
 
