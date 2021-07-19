@@ -45,7 +45,9 @@ Other popular conventions and guidelines (which are similar, but have some confl
 
 ## Note
 Microsoft themselves seem to have conflicting rules too:
-* Microsoft Capitalization Conventions: Do not use underscores to differentiate words, or for that matter, anywhere in identifiers.
-* Microsoft C# Coding Conventions: Use camel casing ("camelCasing") when naming `private` or `internal` fields, and prefix them with `_`.
+* Microsoft Capitalization Conventions:\
+Do not use underscores to differentiate words, or for that matter, anywhere in identifiers.
+* Microsoft C# Coding Conventions:\
+Use camel casing ("camelCasing") when naming `private` or `internal` fields, and prefix them with `_`.
 * 🤔
 ***
