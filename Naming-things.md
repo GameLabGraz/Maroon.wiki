@@ -21,9 +21,9 @@ Code
 These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/).
 
 These are noteworthy pages of these guidelines:
-* [Naming Guidelines Overview](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
-* [Naming Guidelines (Capitalization Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
-* [Naming Guidelines (General Naming Conventions)](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
+* [Naming Guidelines: Overview](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
+* [Naming Guidelines: Capitalization Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
+* [Naming Guidelines: General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
 
 Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
 * [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
