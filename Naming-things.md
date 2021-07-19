@@ -11,7 +11,7 @@
 ✔️ DO choose easily readable identifier names.\
 For example, a property named HorizontalAlignment is more English-readable than AlignmentHorizontal.
 
-✔️ DO favor readability over brevity.
+✔️ DO favor readability over brevity.\
 The property name CanScrollHorizontally is better than ScrollableX (an obscure reference to the X-axis).
 
 ## Capitalization Conventions
