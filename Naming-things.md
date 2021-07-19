@@ -15,9 +15,9 @@ For example, a property named HorizontalAlignment is more English-readable than 
 The property name CanScrollHorizontally is better than ScrollableX (an obscure reference to the X-axis).
 
 ## Capitalization Conventions
+To differentiate words in an identifier, capitalize the first letter of each word in the identifier. Do not use underscores to differentiate words.
 
-* To differentiate words in an identifier, capitalize the first letter of each word in the identifier. Do not use underscores to differentiate words.
-* Capitalize the first character of each word (including acronyms over two letters in length), as shown in the following examples: `PropertyDescriptor`, `HtmlTag`
+Capitalize the first character of each word (including acronyms over two letters in length), as shown in the following examples: `PropertyDescriptor`, `HtmlTag`
 
 ## Code
 
