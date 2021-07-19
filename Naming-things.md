@@ -30,7 +30,8 @@ Capitalize the first character of each word (including acronyms over two letters
 
 ## Inspiration
 
-These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/). These are noteworthy pages of these guidelines:
+These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/).\
+These are noteworthy pages of these guidelines:
 * [Naming Guidelines: Overview](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
 * [Naming Guidelines: Capitalization Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
 * [Naming Guidelines: General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
@@ -40,7 +41,11 @@ The conventions for C# are also based on the Microsoft C# conventions:
 * [.NET C# Coding Style on GitHub](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
 
 Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
-
 * [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html)
 
+Note:\
+Microsoft themselves seem to have conflicting rules too:
+* Microsoft Capitalization Conventions: Do not use underscores to differentiate words, or for that matter, anywhere in identifiers.
+* Microsoft C# Coding Conventions: Use camel casing ("camelCasing") when naming `private` or `internal` fields, and prefix them with `_`.
+* 🤔
 ***
