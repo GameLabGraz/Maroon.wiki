@@ -43,7 +43,7 @@ The conventions for C# are also based on the Microsoft C# conventions:
 Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
 * [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html)
 
-Note:\
+## Note
 Microsoft themselves seem to have conflicting rules too:
 * Microsoft Capitalization Conventions: Do not use underscores to differentiate words, or for that matter, anywhere in identifiers.
 * Microsoft C# Coding Conventions: Use camel casing ("camelCasing") when naming `private` or `internal` fields, and prefix them with `_`.
