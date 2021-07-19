@@ -5,13 +5,6 @@
 * Where possible the file name should be the same as the name of the main class in the file, e.g. MyClass.cs
 * In general, prefer one core class per file
 
-## Word Choice
-✔️ DO choose easily readable identifier names.\
-For example, a property named HorizontalAlignment is more English-readable than AlignmentHorizontal.
-
-✔️ DO favor readability over brevity.\
-The property name CanScrollHorizontally is better than ScrollableX (an obscure reference to the X-axis).
-
 ## Capitalization Conventions
 To differentiate words in an identifier, capitalize the first letter of each word in the identifier. Do not use underscores to differentiate words.
 
