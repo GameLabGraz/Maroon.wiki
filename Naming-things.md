@@ -30,16 +30,17 @@ Capitalize the first character of each word (including acronyms over two letters
 
 ## Inspiration
 
-These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/).
-
-These are noteworthy pages of these guidelines:
+These conventions are mainly based on the [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/). These are noteworthy pages of these guidelines:
 * [Naming Guidelines: Overview](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
 * [Naming Guidelines: Capitalization Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
 * [Naming Guidelines: General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
 
-Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
+The conventions for C# are also based on the Microsoft C# conventions:
 * [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 * [.NET C# Coding Style on GitHub](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
+
+Other popular conventions and guidelines (which are similar, but have some conflicting rules) are:
+
 * [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html)
 
 ***
