@@ -18,7 +18,7 @@ Code
 
 ## Inspiration
 
-Mainly based on
+These conventions are mainly based on
 [Microsoft C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)\
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/ \
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
