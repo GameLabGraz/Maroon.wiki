@@ -4,7 +4,7 @@
 
 | Name  | Version     | Download/Link      |
 |-------|-------------|--------------------|
-| Unity | 2019.4.24f1 | [Unity]            |
+| Unity | 2019.4.32f1 | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
