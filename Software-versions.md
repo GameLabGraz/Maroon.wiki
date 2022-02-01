@@ -2,9 +2,9 @@
 
 ## Unity
 
-| Name  | Version     | Download/Link      |
-|-------|-------------|--------------------|
-| Unity | 2019.4.32f1 | [Unity]            |
+| Name  | Version       | Download/Link      |
+|-------|---------------|--------------------|
+| Unity | 2019.4.35 LTS | [Unity]            |
 
 [Unity]: https://unity3d.com/get-unity/download/archive
 
