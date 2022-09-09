@@ -8,7 +8,7 @@
 
 Plain text serialization must be active to avoid unresolvable merge conflicts:
 
-    Project Settings > Asset Serialization > Mode: “Force Text”
+    Project Settings > Editor > Asset Serialization > Mode: “Force Text”
 
 Git does not understand the semantics of scenes and prefab files, therefore it must be configured to not automatically merge these files and treat them like binary files in the .gitattributes file:
 
