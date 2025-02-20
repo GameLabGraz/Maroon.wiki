@@ -1,5 +1,6 @@
 **Usage**\
-[:video_game: Playing Maroon](./Playing-Maroon)
+[:video_game: Playing Maroon](./Playing-Maroon)\
+[:video_game: Integrating Maroon's WebGL Build](./Integrating-Maroon's-WebGL-Build-Into-Your-Website)
 
 **General**\
 [:house: Home](./)\
