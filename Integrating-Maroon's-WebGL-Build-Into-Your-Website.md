@@ -1,3 +1,5 @@
+You can create a link that directly loads a certain experiment or directly loads a specific experiment configuration.
+
 Please follow the instructions under [Build Instructions](./build-instructions) to find out how you can get a WebGL build of Maroon. Once you have a build, upload it to your server. Maroon also has a few features that can help you integrate it into your website. Alternatively you can also use some (not all though) of the features with our web build hosted at [https://maroon.tugraz.at/build/web/](https://maroon.tugraz.at/build/web/).
 
 # Overview
