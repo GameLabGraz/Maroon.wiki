@@ -1,1 +1,1 @@
-Pleae follow the instructions at [this page](./../playing-maroon) to find out how you can get a WebGL build of Maroon. Once you have a build, upload the build onto your server.
+Pleae follow the instructions at [this page](./playing-maroon) to find out how you can get a WebGL build of Maroon. Once you have a build, upload the build onto your server.
