@@ -1,4 +1,4 @@
-> :warning: **Deprecated**: We are currently updating Mirror, information on this page is outdated
+> :warning: **Deprecated**: Maroon's Multiplayer support has been removed and is not supported anymore.
 
 With Jannik Hildebrandt's master thesis, a multi-user network was added to Maroon. This page explains where to look in case of errors and how to add multi-user support to existing or new experiments.
 
