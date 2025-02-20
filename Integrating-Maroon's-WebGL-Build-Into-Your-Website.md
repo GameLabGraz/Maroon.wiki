@@ -19,7 +19,9 @@ The following table provides an overview regarding which features are available 
 Linking to a specific experiment will automatically start the experiment once Maroon has loaded. For example, [this link](https://maroon.tugraz.at/build/web/?loadScene=FaradaysLaw) automatically loads the Faraday's Law experiment.
 
 To load a specific experiment, simply append the following text to the URL where Maroon is hosted:
-`?loadScene=ExperimentName`.
+```
+?loadScene=ExperimentName
+```
 For example, if Maroon is hosted on `https://maroon.tugraz.at/build/web/`, and you want to load the Pendulum experiment, the URL becomes 
 `https://maroon.tugraz.at/build/web/?loadScene=Pendulum`.
 
