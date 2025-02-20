@@ -8,7 +8,7 @@ Below you can find documentation on how to assemble a JSON config string yoursel
 
 ***
 ### 3D Motion Simulation
-The 3D Motion Simulation experiment configuration allows you to choose one of the predefined backgrounds, change the functions, DeltaT, etc.
+The 3D Motion Simulation experiment configuration allows you to choose one of the predefined backgrounds, change the function parameters, DeltaT, etc.
 
 **Example:**
 ```
@@ -31,7 +31,100 @@ The 3D Motion Simulation experiment configuration allows you to choose one of th
 	"Vz" : "0"
 }
 ```
-Examples for the 3D Motion Simulation configurations can be found here: [https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/StreamingAssets/Config/3DMotionSimulation](https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/StreamingAssets/Config/3DMotionSimulation).
+
+Further examples for the 3D Motion Simulation configurations can be found in the .json files here: [https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/StreamingAssets/Config/3DMotionSimulation](https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/StreamingAssets/Config/3DMotionSimulation).
 
 ***
 ### Optics 
+The Optics simulation experiment configuration allows you to change the ray thickness, the camera presets, and add so-called tabled objects such as light sources, apertures, lenses, etc.
+
+**Example:**
+```
+{
+  "$type": "Maroon.Physics.Optics.Manager.OpticsParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "presetNameTranslationKey": "Nearsighted Eye",
+  "rayThickness": 0.15,
+  "cameraSettingBaseView": {
+    "$type": "Maroon.Physics.Optics.Camera.CameraControls+CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Position": {
+      "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": -0.12,
+      "y": 2.6,
+      "z": 1.0
+    },
+    "Rotation": {
+      "$type": "Maroon.Utils.SerializableQuaternion, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": 0.4422887,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.896872759
+    },
+    "FOV": 3.0
+  },
+  "cameraSettingTopView": {
+    "$type": "Maroon.Physics.Optics.Camera.CameraControls+CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Position": {
+      "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": -0.12,
+      "y": 3.0,
+      "z": 2.08
+    },
+    "Rotation": {
+      "$type": "Maroon.Utils.SerializableQuaternion, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": 0.707106769,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.707106769
+    },
+    "FOV": 3.0
+  },
+  "tableObjectParameters": {
+    "$type": "System.Collections.Generic.List`1[[Maroon.Physics.Optics.TableObject.TableObjectParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+    "$values": [
+      {
+        "$type": "Maroon.Physics.Optics.TableObject.LightComponent.ParallelSourceParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "numberOfRays": 20,
+        "distanceBetweenRays": 0.000400000019,
+        "waveLengths": null,
+        "position": {
+          "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "x": 1.78,
+          "y": 0.0,
+          "z": 0.577
+        },
+        "rotation": null
+      },
+      {
+        "$type": "Maroon.Physics.Optics.TableObject.OpticalComponent.EyeParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "f": 0.022,
+        "position": {
+          "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "x": 1.9,
+          "y": 0.0,
+          "z": 0.577
+        },
+        "rotation": null
+      },
+      {
+        "$type": "Maroon.Physics.Optics.TableObject.OpticalComponent.LensParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "R1": 0.05,
+        "R2": 0.024,
+        "d1": 0.001,
+        "d2": 0.001,
+        "Rc": 0.065,
+        "A": 1.458,
+        "B": 3540.0,
+        "position": {
+          "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "x": 1.882,
+          "y": 0.0,
+          "z": 0.577001035
+        },
+        "rotation": null
+      }
+    ]
+  }
+}
+```
+
+Further examples for the Optics configurations can be found in the .json files here: [https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/Maroon/scenes/experiments/OpticsSimulations/Resources/Presets](https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/Maroon/scenes/experiments/OpticsSimulations/Resources/Presets).
