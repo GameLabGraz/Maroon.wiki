@@ -21,4 +21,4 @@ Maroon is planned to be released on the platform [Steam](https://store.steampowe
 
 Alternatively, you can also build Maroon yourself. Clone the repository, then open the project in Unity. Then click 'Maroon Build', then 'Conventional Maroon', and then select the desired platform.
 
-If you would like, you can also integrate a WebGL build of Maroon into your website.
+If you would like, you can also [integrate a WebGL build of Maroon into your website](./Integrating-Maroon's-WebGL-Build-Into-Your-Website).
