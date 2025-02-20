@@ -1,0 +1,1 @@
+An experiment config is stored as a JSON string.
