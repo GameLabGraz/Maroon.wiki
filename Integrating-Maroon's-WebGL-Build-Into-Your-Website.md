@@ -58,6 +58,13 @@ For example, if Maroon is hosted on `https://maroon.tugraz.at/build/web/`, to lo
 
 ***
 ## Load Experiment Configurations via Javascript
+An experiment config can be loaded dynamically by Maroon when the website that embeds Maroon sends a [JSON string](./experiment-config-json) via Javascript to the Maroon instance.
+
+**Supported Experiments:**
+* Optics
 
 ***
 ## Load Experiment Configurations via URL fragments
+Similar to the [loading of experiment configurations via Javascript](./Integrating-Maroon's-WebGL-Build-Into-Your-Website#load-experiment-configurations-via-javascript), a config can also be loaded via a [JSON string](./experiment-config-json) passed in the URL fragment (i.e. the part of an URL after the `#`). 
+**Supported Experiments:**
+* Optics
