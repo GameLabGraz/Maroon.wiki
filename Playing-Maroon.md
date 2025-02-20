@@ -1,4 +1,4 @@
-Maroon is freely available and can be downloaded or even played in browsers.
+Maroon is freely available and can be downloaded, played in browsers, or built by yourself.
 
 # In Your Browser
 
