@@ -1,3 +1,6 @@
+**Usage**\
+[:video_game: Playing Maroon](./Playing-Maroon)
+
 **General**\
 [:house: Home](./)\
 [:bookmark_tabs: Software versions](./Software-versions)\
