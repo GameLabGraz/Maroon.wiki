@@ -4,6 +4,7 @@ The configurations for different experiments might differ from each other signif
 ```
 "$type": "Maroon.Physics.Optics.Manager.OpticsParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
 ```
+Otherwise, you can omit optional fields.
 Below you can find documentation on how to assemble a JSON config string yourself and where to find examples.
 
 ***
@@ -36,7 +37,7 @@ Further examples for the 3D Motion Simulation configurations can be found in the
 
 ***
 ### Optics 
-The Optics simulation experiment configuration allows you to change the ray thickness, the camera presets, and add so-called tabled objects such as light sources, apertures, lenses, etc.
+The Optics simulation experiment configuration allows you to change the ray thickness, the camera presets, and add so-called table objects such as light sources, apertures, lenses, etc. Beware that these table objects have many parameters, thus the configuration string might become quite long.
 
 **Example:**
 ```
