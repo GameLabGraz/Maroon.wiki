@@ -101,7 +101,7 @@ In order to send the JSON config to Maroon via Javascript, you need to have the 
 
 ***
 ## Load Experiment Configurations via URL fragments
-Similar to the [loading of experiment configurations via Javascript](./Integrating-Maroon's-WebGL-Build-Into-Your-Website#load-experiment-configurations-via-javascript), a config can also be loaded via a [JSON string](./experiment-config-json) passed in the URL fragment (i.e. the part of an URL after the `#`). To be more specific, the default HTML template of a Maroon build actually has Javascript code built-in that parses the URL fragment and then sends the JSON from the URL fragment to Maroon, as described above.
+Similar to the [loading of experiment configurations via Javascript](./Integrating-Maroon's-WebGL-Build-Into-Your-Website#load-experiment-configurations-via-javascript), a config can also be loaded via a [JSON string](./experiment-config-json) passed in the URL fragment (i.e. the part of an URL after the `#`). To be more specific, the default HTML template of a Maroon build actually has Javascript code built-in that parses the URL fragment and then sends the JSON from the URL fragment to Maroon, as described above. Loading experiment configurations via a URL fragment also works with [with our WebGL build of Maroon](https://maroon.tugraz.at/build/web/).
 
 **Supported Experiments:**
 * Optics
