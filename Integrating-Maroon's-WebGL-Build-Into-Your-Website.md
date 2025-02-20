@@ -2,7 +2,7 @@ Please follow the instructions under [Build Instructions](./build-instructions) 
 
 # Overview
 The following table provides an overview regarding which features are available and their requirements. 
-> :warning: Please note that the experiment configuration loading is not supported for all experiments: Config loading support for an experiment via one method does not automatically imply the config loading support via other methods.
+> :warning: Please note that the experiment configuration loading is not supported for all experiments:
 
 | Feature                            | Works with the <br> [TU Graz Web Build](https://maroon.tugraz.at/build/web/) | Works When Hosting <br> the Web Build Yourself |
 | ---------------------------------- | ---------------------------------------------------------------------------- | ---------------|
@@ -23,7 +23,19 @@ For example, if Maroon is hosted on `https://maroon.tugraz.at/build/web/`, and y
 
 
 # Load Experiment Configurations
-### Load Experiment Configurations via Files Stored on your Webserver
+
+Some experiments support loading a certain configuration for them from a source outside of the Maroon instance. The configurations are stored as a JSON string. Once you assembled a valid JSON string, you can then pass it to Maroon either via a file that lies on your web server, via Javascript, or via the URL fragment.
+
+> :warning: Please note that config loading support for an experiment via one method does not automatically imply the config loading support via other methods.
+
+The following table shows which experiments support loading their configuration with different methods.
+
+| Experiment           | Via Config Files   | Via Javascript & <br/> URL Fragment |
+| -------------------- | ------------------ | ----------------------------------- |
+| 3D Motion Simulation | :white_check_mark: | :no_entry:                          |
+| Optics               | :no_entry:         | :white_check_mark:                  |
+
+### Load Experiment Configurations via Config Files Stored on your Webserver
 
 ### Load Experiment Configurations via Javascript
 ### Load Experiment Configurations via URL fragments
