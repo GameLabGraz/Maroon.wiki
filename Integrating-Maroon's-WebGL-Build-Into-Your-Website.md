@@ -47,7 +47,7 @@ An experiment configuration can be loaded by putting a file on your server where
 * 3D Motion Simulation
 
 To load an experiment config, you need to create a JSON file on the web server. The configs are located at `<Maroon Location>\StreamingAssets\Config\<Experiment>`, e.g. `<Maroon Location>\StreamingAssets\Config\3DMotionSimulation`.
-To load the experiment config, you need to [link to the experiment scene as described above](.\Integrating-Maroon's-WebGL-Build-Into-Your-Website#linking-to-experiments), and then append to the URL 
+To load the experiment config, you need to [link to the experiment scene as described above](./Integrating-Maroon's-WebGL-Build-Into-Your-Website#linking-to-experiments), and then append to the URL 
 ```
 &config=configName
 ```
