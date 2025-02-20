@@ -1,7 +1,8 @@
 **Usage**\
 [:video_game: Playing Maroon](./Playing-Maroon)\
 [:hammer: Build Instructions](./Build-Instructions)\
-[:computer: Integrating Maroon's WebGL Build](./Integrating-Maroon's-WebGL-Build-Into-Your-Website)
+[:computer: Integrating Maroon's WebGL Build](./Integrating-Maroon's-WebGL-Build-Into-Your-Website)\
+[:page_facing_up: Experiment Config JSON](./experiment-config-json)
 
 **General**\
 [:house: Home](./)\
