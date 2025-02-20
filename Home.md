@@ -1,6 +1,8 @@
+# Welcome
 ***
-
-Welcome to the wiki, here we collect info on how we develop Maroon. If you are looking for general information about Maroon please have a look at our [readme](../) or [website](https://maroon.tugraz.at/).
+Welcome to the wiki. Here we collect info on how we develop Maroon. 
+* If you are interested in trying out Maroon for yourself, please look at [Playing Maroon](./Playing-Maroon).
+* Or if you are looking for general information about Maroon please have a look at our [readme](../) or [website](https://maroon.tugraz.at/).
 
 ***
 
