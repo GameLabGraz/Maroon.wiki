@@ -1,6 +1,6 @@
 **Usage**\
 [:video_game: Playing Maroon](./Playing-Maroon)\
-[🔨 : Build Instructions](./Build-Instructions)\
+[:hammer: Build Instructions](./Build-Instructions)\
 [:computer: Integrating Maroon's WebGL Build](./Integrating-Maroon's-WebGL-Build-Into-Your-Website)
 
 **General**\
