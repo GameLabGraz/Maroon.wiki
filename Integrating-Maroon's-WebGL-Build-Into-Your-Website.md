@@ -111,6 +111,7 @@ To create such an experiment config fragment URL, you have [link to the desired 
 #config=<properly escaped JSON config>
 ```
 > :warning: Do not confuse `#config` with `&config`!
+
 So the full URL might look something like `https://maroon.tugraz.at/build/web/?loadScene=Optics#config=<replace with config JSON string>`.
 
 > :warning: Beware that the JSON config string needs to be properly escaped! Browsers assume a `+` is a ` ` (space), thus you need to replace any actual `+` with `%2B` so that it works with browsers.
