@@ -6,12 +6,13 @@ Please follow the instructions under [Build Instructions](./build-instructions) 
 The following table provides an overview regarding which features are available and their requirements. 
 > :warning: Please note that the experiment configuration loading is not supported for all experiments:
 
-| Feature                            | Works with the <br> [TU Graz Web Build](https://maroon.tugraz.at/build/web/) | Works When Hosting <br> the Web Build Yourself |
-| ---------------------------------- | ---------------------------------------------------------------------------- | ---------------|
-| Linking to experiments             | :white_check_mark: | :white_check_mark: |
-| Experiment Config via File         | :no_entry:         | :white_check_mark: |
-| Experiment Config via Javascript   | :no_entry:         | :white_check_mark: |
-| Experiment Config via URL Fragment | :white_check_mark: | :white_check_mark: |
+| Feature                             | Works with the <br> [TU Graz Web Build](https://maroon.tugraz.at/build/web/) | Works When Hosting <br> the Web Build Yourself |
+| ----------------------------------- | ---------------------------------------------------------------------------- | ---------------|
+| Linking to experiments              | :white_check_mark: | :white_check_mark: |
+| Experiment Config via File (Preset) | :white_check_mark: | :white_check_mark: |
+| Experiment Config via File (Custom) | :no_entry:         | :white_check_mark: |
+| Experiment Config via Javascript    | :no_entry:         | :white_check_mark: |
+| Experiment Config via URL Fragment  | :white_check_mark: | :white_check_mark: |
 
 
 # Linking to Experiments
@@ -39,7 +40,19 @@ The following table shows which experiments support loading their configuration 
 | 3D Motion Simulation | :white_check_mark: | :no_entry:                          |
 | Optics               | :no_entry:         | :white_check_mark:                  |
 
-### Load Experiment Configurations via Config Files Stored on your Webserver
+## Load Experiment Configurations via Config Files Stored on your Webserver
+An experiment configuration can be loaded by putting a file on your server where Maroon is hosted. When passing the desired config file as a URL Parameter, the server will then load the desired preset. Loading one of the default presets can also be done with our Maroon web build, e.g. [https://maroon.tugraz.at/build/web/?loadScene=3DMotionSimulation&config=BallInTheWind](https://maroon.tugraz.at/build/web/?loadScene=3DMotionSimulation&config=BallInTheWind). For custom presets, you need to create a JSON file on your server.
 
-### Load Experiment Configurations via Javascript
-### Load Experiment Configurations via URL fragments
+**Supported Experiments:**
+* 3D Motion Simulation
+
+To load an experiment config, you need to create a JSON file on the web server. The configs are located at `<Maroon Location>\StreamingAssets\Config\<Experiment>`, e.g. `<Maroon Location>\StreamingAssets\Config\3DMotionSimulation`.
+To load the experiment config, you need to load the experiment scene as described above, and then append to the URL 
+```
+&config=configName
+```
+For example, to load the 3DMotionSimulation configuration RocketLaunch TODO
+
+
+## Load Experiment Configurations via Javascript
+## Load Experiment Configurations via URL fragments
