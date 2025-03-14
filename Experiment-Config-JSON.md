@@ -43,83 +43,84 @@ The Optics simulation experiment configuration allows you to change the ray thic
 ```
 {
   "$type": "Maroon.Physics.Optics.Manager.OpticsParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-  "presetNameTranslationKey": "Nearsighted Eye",
-  "rayThickness": 0.15,
+  "presetNameTranslationKey": "Focal Length",
+  "rayThickness": 1.2,
   "cameraSettingBaseView": {
-    "$type": "Maroon.Physics.Optics.Camera.CameraControls+CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$type": "Maroon.Physics.Optics.Camera.CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
     "Position": {
       "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-      "x": -0.12,
+      "x": -0.065,
       "y": 2.6,
       "z": 1.0
     },
-    "Rotation": {
+    "RotationQuaternion": {
       "$type": "Maroon.Utils.SerializableQuaternion, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
       "x": 0.4422887,
       "y": 0.0,
       "z": 0.0,
       "w": 0.896872759
     },
-    "FOV": 3.0
+    "Rotation": {
+      "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": 52.5000038,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FOV": 36.0
   },
   "cameraSettingTopView": {
-    "$type": "Maroon.Physics.Optics.Camera.CameraControls+CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$type": "Maroon.Physics.Optics.Camera.CameraSetting, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
     "Position": {
       "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-      "x": -0.12,
+      "x": -0.06,
       "y": 3.0,
-      "z": 2.08
+      "z": 2.1
     },
-    "Rotation": {
+    "RotationQuaternion": {
       "$type": "Maroon.Utils.SerializableQuaternion, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
       "x": 0.707106769,
       "y": 0.0,
       "z": 0.0,
       "w": 0.707106769
     },
-    "FOV": 3.0
+    "Rotation": {
+      "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "x": 90.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FOV": 36.0
   },
   "tableObjectParameters": {
     "$type": "System.Collections.Generic.List`1[[Maroon.Physics.Optics.TableObject.TableObjectParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
     "$values": [
       {
         "$type": "Maroon.Physics.Optics.TableObject.LightComponent.ParallelSourceParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "numberOfRays": 20,
-        "distanceBetweenRays": 0.000400000019,
+        "numberOfRays": 16,
+        "distanceBetweenRays": 0.0038,
         "waveLengths": null,
         "position": {
           "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-          "x": 1.78,
+          "x": 1.2,
           "y": 0.0,
-          "z": 0.577
-        },
-        "rotation": null
-      },
-      {
-        "$type": "Maroon.Physics.Optics.TableObject.OpticalComponent.EyeParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "f": 0.022,
-        "position": {
-          "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-          "x": 1.9,
-          "y": 0.0,
-          "z": 0.577
+          "z": 0.62
         },
         "rotation": null
       },
       {
         "$type": "Maroon.Physics.Optics.TableObject.OpticalComponent.LensParameters, Maroon.Experiments.OpticsSimulations, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "R1": 0.05,
-        "R2": 0.024,
-        "d1": 0.001,
-        "d2": 0.001,
+        "R1": 0.15,
+        "R2": -0.15,
+        "d1": 0.0145,
+        "d2": 0.0145,
         "Rc": 0.065,
-        "A": 1.458,
-        "B": 3540.0,
+        "A": 1.728,
+        "B": 13420.0,
         "position": {
           "$type": "Maroon.Utils.SerializableVector3, Maroon.ReusableScripts.Utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-          "x": 1.882,
+          "x": 1.7,
           "y": 0.0,
-          "z": 0.577001035
+          "z": 0.62
         },
         "rotation": null
       }
@@ -127,5 +128,6 @@ The Optics simulation experiment configuration allows you to change the ray thic
   }
 }
 ```
+Note that for the rotations you can either pass a Quaternion value via `RotationQuaternion`, or you can pass Euler angles (unit vector) rotation via `Rotation`. If both are passed, the quaternion value will be used.
 
 Further examples for the Optics configurations can be found in the .json files here: [https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/Maroon/scenes/experiments/OpticsSimulations/Resources/Presets](https://github.com/GameLabGraz/Maroon/tree/develop/unity/Assets/Maroon/scenes/experiments/OpticsSimulations/Resources/Presets).
