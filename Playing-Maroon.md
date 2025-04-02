@@ -15,7 +15,7 @@ You can download Maroon for PC or VR. Either directly or via Steam.
 The newest release of Maroon can be downloaded directly from our website [https://maroon.tugraz.at/](https://maroon.tugraz.at/).
 
 ### Steam
-Maroon is planned to be released on the platform [Steam](https://store.steampowered.com/app/1608360/Maroon/) as well. Once it has been released, you can download it from Steam. Steam will also provide automatic updates to Maroon. You can also choose whether you want to run Maroon in desktop mode or in Virtual Reality.
+Maroon has been released on the platform [Steam](https://store.steampowered.com/app/1608360/Maroon/) as well. You can download it from Steam. Steam will also provide automatic updates to Maroon. You can also choose whether you want to run Maroon in desktop mode or in Virtual Reality.
 
 # Build
 
